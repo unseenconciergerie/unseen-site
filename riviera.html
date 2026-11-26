@@ -7,7 +7,7 @@
 <title>French Riviera Concierge: Villas, Yachts, Monaco | UNSEEN.</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="UNSEEN.">
-<meta property="og:url" content="https://unseenconciergerie.com/riviera.html">
+<meta property="og:url" content="https://unseenconciergerie.com/riviera">
 <meta property="og:title" content="French Riviera Concierge: Villas, Yachts, Monaco | UNSEEN.">
 <meta property="og:description" content="UNSEEN. on the French Riviera: Monaco, Saint-Tropez, Cannes, Cap Ferrat. Villas, yachts, beach clubs, the Grand Prix and the Festival.">
 <meta property="og:image" content="https://unseenconciergerie.com/img/og-riviera.jpg">
@@ -18,7 +18,7 @@
 <link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="description" content="UNSEEN. on the French Riviera: Monaco, Saint-Tropez, Cannes, Cap Ferrat. Villas, yachts, beach clubs, the Grand Prix and the Festival.">
-<link rel="canonical" href="https://unseenconciergerie.com/riviera.html">
+<link rel="canonical" href="https://unseenconciergerie.com/riviera">
 <link rel="stylesheet" href="fonts.css">
 <style>
 /* Maquette de la page Professionals : charte V1.4 (noir, blanc, sable rosé, anthracite, accent de saison) */
@@ -381,18 +381,108 @@ footer{line-height:1.65}
 /* grilles toujours régulières : six éléments = trois par ligne */
 .svc.six{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:900px){section:not(.sable):not(.sombre) .seasons a{background:var(--sable)}}
-</style></head>
+</style><style>
+@media(min-width:901px){
+  :root{--max:1100px;--pad:40px}
+  section{padding:84px 0}
+  .hero.ouverture-page{min-height:min(62vh,580px)}
+  .hero h1{font-size:clamp(30px,3.4vw,46px)}
+  .hero p{font-size:17px}
+  .hero-in{padding-top:100px}
+  .hero.ouverture-page .hero-in{padding-bottom:56px}
+  .sh{margin-bottom:34px;gap:14px 64px}
+  .sh h2{font-size:clamp(26px,2.7vw,36px)}
+  .lede,.sh .lede{font-size:17px}
+  .btn{min-height:46px;padding:0 24px}
+  .pub h3{font-size:clamp(22px,2.2vw,28px)}
+  .seasons b{font-size:19px}
+  .instant h3,.agenda h3{font-size:20px}
+}
+@media(max-width:900px){
+  section{padding:56px 0}
+  .hero.ouverture-page{min-height:60svh}
+  .sh h2{font-size:clamp(25px,7vw,31px)}
+}
+
+/* ===== maquette 27 : encore un peu plus petit, sur toutes les pages ===== */
+@media(min-width:901px){
+  :root{--max:1060px;--pad:36px}
+  section{padding:72px 0}
+  .hero.ouverture-page{min-height:min(58vh,540px)}
+  .hero h1{font-size:clamp(28px,3.1vw,42px)}
+  .hero p{font-size:16px}
+  .hero-in{padding-top:92px}
+  .hero.ouverture-page .hero-in{padding-bottom:48px}
+  .sh{margin-bottom:30px}
+  .sh h2{font-size:clamp(24px,2.5vw,33px)}
+  .lede,.sh .lede{font-size:16px}
+  .btn{min-height:44px;padding:0 22px;font-size:13px}
+  .pub h3{font-size:clamp(20px,2vw,25px)}
+  .seasons b{font-size:18px}
+  .instant h3,.agenda h3{font-size:19px}
+}
+@media(max-width:900px){
+  section{padding:50px 0}
+  .hero.ouverture-page{min-height:56svh}
+  .hero p{font-size:16px}
+  .sh h2{font-size:clamp(23px,6.6vw,29px)}
+}
+/* ===== voile plus léger sur les photos d'ouverture : la photo reste nette ===== */
+.hero.ouverture-page:after{background:linear-gradient(180deg,rgba(20,19,22,.38) 0%,rgba(20,19,22,.08) 38%,rgba(20,19,22,.62) 100%)}
+.hero.ouverture-page .hero-in h1,.hero.ouverture-page .hero-in p,.hero.ouverture-page .hero-in .k{text-shadow:0 1px 18px rgba(0,0,0,.55)}
+</style>
+<style>
+.dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:64px;align-items:stretch;margin-top:34px}
+.dl-liste{list-style:none;border-top:1px solid #000}
+.dl-liste li{display:grid;grid-template-columns:40px 110px minmax(0,1fr);align-items:baseline;padding:20px 0;border-bottom:1px solid rgba(0,0,0,.14);cursor:pointer}
+.dl-liste picture,.dl-liste p{display:none}
+.dl-liste .k{font-size:13px;font-weight:600;color:var(--accent)}
+.dl-liste .t{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a8183}
+.dl-liste h3{font-size:24px;font-weight:800;letter-spacing:-.015em;color:#9A9092;transition:color .25s;margin:0}
+.dl-liste li.on h3,.dl-liste li:hover h3{color:#000}
+.dl-photo{position:relative;min-height:480px;overflow:hidden;background:#141316;color:#fff}
+.dl-photo .vue{position:absolute;inset:0;opacity:0;transition:opacity .6s;margin:0}
+.dl-photo .vue.on{opacity:1}
+.dl-photo picture{position:absolute;inset:0}
+.dl-photo img{width:100%;height:100%;object-fit:cover}
+.dl-photo .vue:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,19,22,0) 50%,rgba(20,19,22,.82) 100%)}
+.dl-photo figcaption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:26px 30px 28px}
+.dl-photo figcaption .tag{display:block;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:#E6E1E2;margin-bottom:8px}
+.dl-photo figcaption p{font-size:15.5px;line-height:1.6;color:#EEE8E9;max-width:440px;margin:0}
+@media(max-width:900px){
+  .dl{display:block}
+  .dl-photo{display:none}
+  .dl-liste{display:flex;overflow-x:auto;gap:12px;margin:0 calc(var(--pad) * -1);padding:0 var(--pad) 8px;scroll-snap-type:x mandatory;scroll-padding-left:var(--pad);scrollbar-width:none;border-top:0}
+  .dl-liste::-webkit-scrollbar{display:none}
+  .dl-liste li{flex:0 0 80%;scroll-snap-align:start;display:block;padding:0 0 20px;border:0;background:#fff;cursor:default}
+  .dl-liste picture{display:block;aspect-ratio:4/3;overflow:hidden;margin-bottom:16px}
+  .dl-liste picture img{width:100%;height:100%;object-fit:cover}
+  .dl-liste .k{display:none}
+  .dl-liste .t,.dl-liste h3,.dl-liste p{display:block;padding:0 18px}
+  .dl-liste h3{font-size:22px;color:#000;margin-top:6px}
+  .dl-liste p{margin-top:8px;font-size:15px;line-height:1.6;color:#5C5556}
+}
+
+@media(max-width:900px){
+  .dl-liste picture{position:relative;aspect-ratio:4/3;display:block;height:auto}
+  .dl-liste picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+}
+</style>
+<style>.langs{flex-shrink:0;white-space:nowrap}.langs button{white-space:nowrap}</style>
+<style>@media(max-width:900px){.hero.ouverture-page:after{background:linear-gradient(180deg,rgba(20,19,22,.45) 0%,rgba(20,19,22,.55) 40%,rgba(20,19,22,.86) 100%)}}</style>
+<style>@media(max-width:600px){nav.volet > a.g{font-size:25.5px!important}nav.volet > a.p{font-size:15.5px!important}div.bas > a{font-size:15px!important}div.hero-in > h1{font-size:27px!important}div.hero-in > p{font-size:15px!important}div.sh > div > h2{font-size:20.5px!important}div.sh > p.lede{font-size:16.5px!important}div > h3{font-size:19px!important}figcaption > p{font-size:15px!important}div.wrap > h2{font-size:24px!important}div.wrap > p.lede{font-size:16.5px!important}}</style>
+</head>
 <body>
 
 <header class="bar" id="bar"><div class="bar-in">
-  <a class="mark" href="index.html">UNSEEN.</a>
-  <nav><a class="l" href="index.html#services" data-en="Services" data-fr="Services" data-zh="服务">Services</a><a class="l" href="index.html#destinations" data-en="Destinations" data-fr="Destinations" data-zh="目的地">Destinations</a><a class="l" href="index.html#now" data-en="Seasons" data-fr="Saisons" data-zh="当季">Seasons</a><a class="l" href="index.html#contact" data-en="Contact" data-fr="Contact" data-zh="联系我们">Contact</a></nav>
-  <div class="cote"><a class="l" href="professionals.html" data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</a><a class="l" href="companies.html" data-en="Companies" data-fr="Entreprises" data-zh="企业">Companies</a><div class="langs"><button type="button" id="btn-en" data-l="en" aria-pressed="true">EN</button><span>/</span><button type="button" id="btn-fr" data-l="fr" aria-pressed="false">FR</button><span>/</span><button type="button" id="btn-zh" data-l="zh" aria-pressed="false" lang="zh">中文</button></div></div>
+  <a class="mark" href="/">UNSEEN.</a>
+  <nav><a class="l" href="/#services" data-en="Services" data-fr="Services" data-zh="服务">Services</a><a class="l" href="/#destinations" data-en="Destinations" data-fr="Destinations" data-zh="目的地">Destinations</a><a class="l" href="/#now" data-en="Seasons" data-fr="Saisons" data-zh="当季">Seasons</a><a class="l" href="companies" data-en="Companies" data-fr="Entreprises" data-zh="企业服务">Companies</a><a class="l" href="/#contact" data-en="Contact" data-fr="Contact" data-zh="联系我们">Contact</a></nav>
+  <div class="cote"><a class="l" href="professionals" data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</a><div class="langs"><button type="button" id="btn-en" data-l="en" aria-pressed="true">EN</button><span>/</span><button type="button" id="btn-fr" data-l="fr" aria-pressed="false">FR</button><span>/</span><button type="button" id="btn-zh" data-l="zh" aria-pressed="false" lang="zh">中文</button></div></div>
   <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="volet"><span></span><span></span><span></span></button>
 </div></header>
 <nav class="volet" id="volet" aria-hidden="true">
-  <a class="g" href="index.html#services" data-en="Services" data-fr="Services" data-zh="服务">Services</a><a class="g" href="index.html#destinations" data-en="Destinations" data-fr="Destinations" data-zh="目的地">Destinations</a><a class="g" href="index.html#now" data-en="Seasons" data-fr="Saisons" data-zh="当季">Seasons</a><a class="g" href="index.html#contact" data-en="Contact" data-fr="Contact" data-zh="联系我们">Contact</a>
-  <span class="q" data-en="Travel professional?" data-fr="Vous êtes professionnel du voyage ?" data-zh="您是旅游业专业人士？">Travel professional?</span><a class="p" href="professionals.html" data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</a><a class="p" href="companies.html" data-en="Companies" data-fr="Entreprises" data-zh="企业">Companies</a>
+  <a class="g" href="/#services" data-en="Services" data-fr="Services" data-zh="服务">Services</a><a class="g" href="/#destinations" data-en="Destinations" data-fr="Destinations" data-zh="目的地">Destinations</a><a class="g" href="/#now" data-en="Seasons" data-fr="Saisons" data-zh="当季">Seasons</a><a class="g" href="companies" data-en="Companies" data-fr="Entreprises" data-zh="企业服务">Companies</a><a class="g" href="/#contact" data-en="Contact" data-fr="Contact" data-zh="联系我们">Contact</a>
+  <span class="q" data-en="Travel professional?" data-fr="Vous êtes professionnel du voyage ?" data-zh="您是旅游业专业人士？">Travel professional?</span><a class="p" href="professionals" data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</a>
   <div class="bas"><a href="https://wa.me/33613850733">WhatsApp</a><a href="#" data-u="contact" data-d="unseenconciergerie.com">contact&#64;unseenconciergerie.com</a></div>
 </nav>
 
@@ -416,7 +506,7 @@ footer{line-height:1.65}
 
 <section class="sable">
   <div class="wrap">
-    <div class="sh"><div><div class="eyebrow"><span class="n">02</span><span class="t" data-en="Destinations" data-fr="Destinations" data-zh="目的地">Destinations</span></div><h2 data-en="Six places, one coast." data-fr="Six adresses, une seule côte." data-zh="一条海岸，六处去处。">Six places, one coast.</h2></div></div><div class="cards"><article class="cardd rv"><div class="ph"><picture><source type="image/avif" srcset="img/riviera-monaco.avif"><img src="img/riviera-monaco.webp" alt="Yachts in Monaco harbour" data-alt-en="Yachts in Monaco harbour" data-alt-fr="Des yachts dans le port de Monaco" data-alt-zh="摩纳哥港内的游艇" loading="lazy"></picture></div><span class="tag" data-en="Principality" data-fr="Principauté" data-zh="公国">Principality</span><h3 data-en="Monaco" data-fr="Monaco" data-zh="摩纳哥">Monaco</h3><p data-en="The Grand Prix, the Casino square, a table above the harbour." data-fr="Le Grand Prix, la place du Casino, une table au-dessus du port." data-zh="大奖赛、赌场广场，以及俯瞰港口的一张餐桌。">The Grand Prix, the Casino square, a table above the harbour.</p></article><article class="cardd rv"><div class="ph"><picture><source type="image/avif" srcset="img/riviera-tropez.avif"><img src="img/riviera-tropez.webp" alt="A beach club on the Riviera" data-alt-en="A beach club on the Riviera" data-alt-fr="Un beach club sur la Riviera" data-alt-zh="蔚蓝海岸的海滩俱乐部" loading="lazy"></picture></div><span class="tag" data-en="Var" data-fr="Var" data-zh="瓦尔省">Var</span><h3 data-en="Saint-Tropez" data-fr="Saint-Tropez" data-zh="圣特罗佩">Saint-Tropez</h3><p data-en="Pampelonne, the beach clubs, the old port at night." data-fr="Pampelonne, les beach clubs, le vieux port la nuit." data-zh="庞佩洛纳海滩、海滩俱乐部，以及夜色中的老港。">Pampelonne, the beach clubs, the old port at night.</p></article><article class="cardd rv"><div class="ph"><picture><source type="image/avif" srcset="img/riviera-cannes.avif"><img src="img/riviera-cannes.webp" alt="The Croisette in Cannes" data-alt-en="The Croisette in Cannes" data-alt-fr="La Croisette à Cannes" data-alt-zh="戛纳的十字大道" loading="lazy"></picture></div><span class="tag" data-en="Alpes-Maritimes" data-fr="Alpes-Maritimes" data-zh="滨海阿尔卑斯省">Alpes-Maritimes</span><h3 data-en="Cannes" data-fr="Cannes" data-zh="戛纳">Cannes</h3><p data-en="The Croisette, the Festival in May, the islands opposite." data-fr="La Croisette, le Festival en mai, les îles juste en face." data-zh="十字大道、五月的电影节，以及对面的群岛。">The Croisette, the Festival in May, the islands opposite.</p></article><article class="cardd rv"><div class="ph"><picture><source type="image/avif" srcset="img/riviera-ferrat.avif"><img src="img/riviera-ferrat.webp" alt="A villa above a cove on Cap Ferrat" data-alt-en="A villa above a cove on Cap Ferrat" data-alt-fr="Une villa au-dessus d&#x27;une crique du Cap Ferrat" data-alt-zh="费拉角海湾上方的别墅" loading="lazy"></picture></div><span class="tag" data-en="The cape" data-fr="Le cap" data-zh="海角">The cape</span><h3 data-en="Cap Ferrat" data-fr="Cap Ferrat" data-zh="费拉角">Cap Ferrat</h3><p data-en="Villas behind the pines, the quietest bays on the coast." data-fr="Des villas derrière les pins, les baies les plus calmes de la côte." data-zh="松林后的别墅，整条海岸最安静的海湾。">Villas behind the pines, the quietest bays on the coast.</p></article><article class="cardd rv"><div class="ph"><picture><source type="image/avif" srcset="img/riviera-eze.avif"><img src="img/riviera-eze.webp" alt="A stone street in Èze village" data-alt-en="A stone street in Èze village" data-alt-fr="Une ruelle en pierre du village d&#x27;Èze" data-alt-zh="埃兹村的石板小巷" loading="lazy"></picture></div><span class="tag" data-en="Above the sea" data-fr="Au-dessus de la mer" data-zh="临海之上">Above the sea</span><h3 data-en="Èze" data-fr="Èze" data-zh="埃兹">Èze</h3><p data-en="A village above the sea, dinner on a terrace at sunset." data-fr="Un village perché au-dessus de la mer, un dîner en terrasse au coucher du soleil." data-zh="悬于海上的小村，日落时分在露台晚餐。">A village above the sea, dinner on a terrace at sunset.</p></article><article class="cardd rv"><div class="ph"><picture><source type="image/avif" srcset="img/riviera-mer.avif"><img src="img/riviera-mer.webp" alt="The deck of a yacht at sea" data-alt-en="The deck of a yacht at sea" data-alt-fr="Le pont d&#x27;un yacht en mer" data-alt-zh="海上游艇的甲板" loading="lazy"></picture></div><span class="tag" data-en="At sea" data-fr="En mer" data-zh="海上">At sea</span><h3 data-en="On board" data-fr="À bord" data-zh="游艇之上">On board</h3><p data-en="A yacht for the day or the week, with crew, tender and chef." data-fr="Un yacht pour la journée ou la semaine, avec équipage, annexe et chef." data-zh="按天或按周包租游艇，配备船员、接驳艇与主厨。">A yacht for the day or the week, with crew, tender and chef.</p></article></div>
+    <div class="sh"><div><div class="eyebrow"><span class="n">02</span><span class="t" data-en="Destinations" data-fr="Destinations" data-zh="目的地">Destinations</span></div><h2 data-en="Six places, one coast." data-fr="Six adresses, une seule côte." data-zh="一条海岸，六处去处。">Six places, one coast.</h2></div></div><div class="dl"><ul class="dl-liste" id="dl-liste"><li data-i="0" class="on"><picture><source type="image/avif" srcset="img/riviera-monaco.avif"><img src="img/riviera-monaco.webp" alt="Yachts in Monaco harbour" data-alt-en="Yachts in Monaco harbour" data-alt-fr="Des yachts dans le port de Monaco" data-alt-zh="摩纳哥港内的游艇"></picture><span class="k">01</span><span class="t" data-en="Principality" data-fr="Principauté" data-zh="公国">Principality</span><div><h3 data-en="Monaco" data-fr="Monaco" data-zh="摩纳哥">Monaco</h3><p data-en="The Grand Prix, the Casino square, a table above the harbour." data-fr="Le Grand Prix, la place du Casino, une table au-dessus du port." data-zh="大奖赛、赌场广场，以及俯瞰港口的一张餐桌。">The Grand Prix, the Casino square, a table above the harbour.</p></div></li><li data-i="1"><picture><source type="image/avif" srcset="img/riviera-tropez.avif"><img src="img/riviera-tropez.webp" alt="A beach club on the Riviera" data-alt-en="A beach club on the Riviera" data-alt-fr="Un beach club sur la Riviera" data-alt-zh="蔚蓝海岸的海滩俱乐部"></picture><span class="k">02</span><span class="t" data-en="Var" data-fr="Var" data-zh="瓦尔省">Var</span><div><h3 data-en="Saint-Tropez" data-fr="Saint-Tropez" data-zh="圣特罗佩">Saint-Tropez</h3><p data-en="Pampelonne, the beach clubs, the old port at night." data-fr="Pampelonne, les beach clubs, le vieux port la nuit." data-zh="庞佩洛纳海滩、海滩俱乐部，以及夜色中的老港。">Pampelonne, the beach clubs, the old port at night.</p></div></li><li data-i="2"><picture><source type="image/avif" srcset="img/riviera-cannes.avif"><img src="img/riviera-cannes.webp" alt="The Croisette in Cannes" data-alt-en="The Croisette in Cannes" data-alt-fr="La Croisette à Cannes" data-alt-zh="戛纳的十字大道"></picture><span class="k">03</span><span class="t" data-en="Alpes-Maritimes" data-fr="Alpes-Maritimes" data-zh="滨海阿尔卑斯省">Alpes-Maritimes</span><div><h3 data-en="Cannes" data-fr="Cannes" data-zh="戛纳">Cannes</h3><p data-en="The Croisette, the Festival in May, the islands opposite." data-fr="La Croisette, le Festival en mai, les îles juste en face." data-zh="十字大道、五月的电影节，以及对面的群岛。">The Croisette, the Festival in May, the islands opposite.</p></div></li><li data-i="3"><picture><source type="image/avif" srcset="img/riviera-ferrat.avif"><img src="img/riviera-ferrat.webp" alt="A villa above a cove on Cap Ferrat" data-alt-en="A villa above a cove on Cap Ferrat" data-alt-fr="Une villa au-dessus d&#x27;une crique du Cap Ferrat" data-alt-zh="费拉角海湾上方的别墅"></picture><span class="k">04</span><span class="t" data-en="The cape" data-fr="Le cap" data-zh="海角">The cape</span><div><h3 data-en="Cap Ferrat" data-fr="Cap Ferrat" data-zh="费拉角">Cap Ferrat</h3><p data-en="Villas behind the pines, the quietest bays on the coast." data-fr="Des villas derrière les pins, les baies les plus calmes de la côte." data-zh="松林后的别墅，整条海岸最安静的海湾。">Villas behind the pines, the quietest bays on the coast.</p></div></li><li data-i="4"><picture><source type="image/avif" srcset="img/riviera-eze.avif"><img src="img/riviera-eze.webp" alt="A stone street in Èze village" data-alt-en="A stone street in Èze village" data-alt-fr="Une ruelle en pierre du village d&#x27;Èze" data-alt-zh="埃兹村的石板小巷"></picture><span class="k">05</span><span class="t" data-en="Above the sea" data-fr="Au-dessus de la mer" data-zh="临海之上">Above the sea</span><div><h3 data-en="Èze" data-fr="Èze" data-zh="埃兹">Èze</h3><p data-en="A village above the sea, dinner on a terrace at sunset." data-fr="Un village perché au-dessus de la mer, un dîner en terrasse au coucher du soleil." data-zh="悬于海上的小村，日落时分在露台晚餐。">A village above the sea, dinner on a terrace at sunset.</p></div></li><li data-i="5"><picture><source type="image/avif" srcset="img/riviera-mer.avif"><img src="img/riviera-mer.webp" alt="The deck of a yacht at sea" data-alt-en="The deck of a yacht at sea" data-alt-fr="Le pont d&#x27;un yacht en mer" data-alt-zh="海上游艇的甲板"></picture><span class="k">06</span><span class="t" data-en="At sea" data-fr="En mer" data-zh="海上">At sea</span><div><h3 data-en="On board" data-fr="À bord" data-zh="游艇之上">On board</h3><p data-en="A yacht for the day or the week, with crew, tender and chef." data-fr="Un yacht pour la journée ou la semaine, avec équipage, annexe et chef." data-zh="按天或按周包租游艇，配备船员、接驳艇与主厨。">A yacht for the day or the week, with crew, tender and chef.</p></div></li></ul><div class="dl-photo" id="dl-photo"><figure class="vue on"><picture><source type="image/avif" srcset="img/riviera-monaco.avif"><img src="img/riviera-monaco.webp" alt="Yachts in Monaco harbour" data-alt-en="Yachts in Monaco harbour" data-alt-fr="Des yachts dans le port de Monaco" data-alt-zh="摩纳哥港内的游艇"></picture><figcaption><span class="tag" data-en="Principality" data-fr="Principauté" data-zh="公国">Principality</span><p data-en="The Grand Prix, the Casino square, a table above the harbour." data-fr="Le Grand Prix, la place du Casino, une table au-dessus du port." data-zh="大奖赛、赌场广场，以及俯瞰港口的一张餐桌。">The Grand Prix, the Casino square, a table above the harbour.</p></figcaption></figure><figure class="vue"><picture><source type="image/avif" srcset="img/riviera-tropez.avif"><img src="img/riviera-tropez.webp" alt="A beach club on the Riviera" data-alt-en="A beach club on the Riviera" data-alt-fr="Un beach club sur la Riviera" data-alt-zh="蔚蓝海岸的海滩俱乐部"></picture><figcaption><span class="tag" data-en="Var" data-fr="Var" data-zh="瓦尔省">Var</span><p data-en="Pampelonne, the beach clubs, the old port at night." data-fr="Pampelonne, les beach clubs, le vieux port la nuit." data-zh="庞佩洛纳海滩、海滩俱乐部，以及夜色中的老港。">Pampelonne, the beach clubs, the old port at night.</p></figcaption></figure><figure class="vue"><picture><source type="image/avif" srcset="img/riviera-cannes.avif"><img src="img/riviera-cannes.webp" alt="The Croisette in Cannes" data-alt-en="The Croisette in Cannes" data-alt-fr="La Croisette à Cannes" data-alt-zh="戛纳的十字大道"></picture><figcaption><span class="tag" data-en="Alpes-Maritimes" data-fr="Alpes-Maritimes" data-zh="滨海阿尔卑斯省">Alpes-Maritimes</span><p data-en="The Croisette, the Festival in May, the islands opposite." data-fr="La Croisette, le Festival en mai, les îles juste en face." data-zh="十字大道、五月的电影节，以及对面的群岛。">The Croisette, the Festival in May, the islands opposite.</p></figcaption></figure><figure class="vue"><picture><source type="image/avif" srcset="img/riviera-ferrat.avif"><img src="img/riviera-ferrat.webp" alt="A villa above a cove on Cap Ferrat" data-alt-en="A villa above a cove on Cap Ferrat" data-alt-fr="Une villa au-dessus d&#x27;une crique du Cap Ferrat" data-alt-zh="费拉角海湾上方的别墅"></picture><figcaption><span class="tag" data-en="The cape" data-fr="Le cap" data-zh="海角">The cape</span><p data-en="Villas behind the pines, the quietest bays on the coast." data-fr="Des villas derrière les pins, les baies les plus calmes de la côte." data-zh="松林后的别墅，整条海岸最安静的海湾。">Villas behind the pines, the quietest bays on the coast.</p></figcaption></figure><figure class="vue"><picture><source type="image/avif" srcset="img/riviera-eze.avif"><img src="img/riviera-eze.webp" alt="A stone street in Èze village" data-alt-en="A stone street in Èze village" data-alt-fr="Une ruelle en pierre du village d&#x27;Èze" data-alt-zh="埃兹村的石板小巷"></picture><figcaption><span class="tag" data-en="Above the sea" data-fr="Au-dessus de la mer" data-zh="临海之上">Above the sea</span><p data-en="A village above the sea, dinner on a terrace at sunset." data-fr="Un village perché au-dessus de la mer, un dîner en terrasse au coucher du soleil." data-zh="悬于海上的小村，日落时分在露台晚餐。">A village above the sea, dinner on a terrace at sunset.</p></figcaption></figure><figure class="vue"><picture><source type="image/avif" srcset="img/riviera-mer.avif"><img src="img/riviera-mer.webp" alt="The deck of a yacht at sea" data-alt-en="The deck of a yacht at sea" data-alt-fr="Le pont d&#x27;un yacht en mer" data-alt-zh="海上游艇的甲板"></picture><figcaption><span class="tag" data-en="At sea" data-fr="En mer" data-zh="海上">At sea</span><p data-en="A yacht for the day or the week, with crew, tender and chef." data-fr="Un yacht pour la journée ou la semaine, avec équipage, annexe et chef." data-zh="按天或按周包租游艇，配备船员、接驳艇与主厨。">A yacht for the day or the week, with crew, tender and chef.</p></figcaption></figure></div></div></div>
   </div>
 </section>
 
@@ -426,27 +516,25 @@ footer{line-height:1.65}
   </div>
 </section>
 
-<div class="mosaic"><figure><picture><source type="image/avif" srcset="img/riviera-m1.avif"><img src="img/riviera-m1.webp" alt="A restaurant built into the rocks above the sea" data-alt-en="A restaurant built into the rocks above the sea" data-alt-fr="Un restaurant accroché aux rochers au-dessus de la mer" data-alt-zh="嵌在海边岩石上的餐厅" loading="lazy"></picture></figure><figure><picture><source type="image/avif" srcset="img/riviera-m2.avif"><img src="img/riviera-m2.webp" alt="A table set facing the bay" data-alt-en="A table set facing the bay" data-alt-fr="Une table dressée face à la baie" data-alt-zh="面朝海湾布置好的餐桌" loading="lazy"></picture></figure><figure><picture><source type="image/avif" srcset="img/riviera-m3.avif"><img src="img/riviera-m3.webp" alt="A beach terrace by the sea" data-alt-en="A beach terrace by the sea" data-alt-fr="Une terrasse de plage au bord de l&#x27;eau" data-alt-zh="海边的海滩露台" loading="lazy"></picture></figure><figure><picture><source type="image/avif" srcset="img/riviera-m4.avif"><img src="img/riviera-m4.webp" alt="A turquoise cove below the hills" data-alt-en="A turquoise cove below the hills" data-alt-fr="Une crique turquoise au pied des collines" data-alt-zh="山脚下的碧绿海湾" loading="lazy"></picture></figure></div>
-
 <section class="cta" id="dates">
   <div class="wrap">
     <div class="eyebrow" style="justify-content:center"><span class="n">04</span><span class="t" data-en="Your stay" data-fr="Votre séjour" data-zh="您的行程">Your stay</span></div>
     <h2 data-en="Tell us the dates." data-fr="Donnez-nous vos dates." data-zh="告诉我们日期。">Tell us the dates.</h2>
     <p class="lede" data-en="One message is enough to start." data-fr="Un message suffit pour commencer." data-zh="一条消息，即可开始。">One message is enough to start.</p>
-    <div class="row"><a class="btn btn-noir" href="https://wa.me/33613850733" data-en="Enquire on WhatsApp" data-fr="Nous écrire sur WhatsApp" data-zh="WhatsApp咨询">Enquire on WhatsApp</a><a class="btn btn-ligne" href="index.html#contact" data-en="Use the contact form" data-fr="Remplir le formulaire" data-zh="使用联系表单">Use the contact form</a></div>
+    <div class="row"><a class="btn btn-noir" href="https://wa.me/33613850733" data-en="Enquire on WhatsApp" data-fr="Nous écrire sur WhatsApp" data-zh="WhatsApp咨询">Enquire on WhatsApp</a><a class="btn btn-ligne" href="/#contact" data-en="Use the contact form" data-fr="Remplir le formulaire" data-zh="使用联系表单">Use the contact form</a></div>
   </div>
 </section>
 <footer><div class="wrap">
   <div class="pied">
     <div><div class="mark">UNSEEN.</div><div class="curated">Curated by UNSEEN.</div><div class="reseaux"><a href="https://wa.me/33613850733" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.1 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a><a href="https://instagram.com/unseen.conciergerie" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/company/unseen-conciergerie" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-.95 1.83-1.95 3.76-1.95 4.02 0 4.76 2.5 4.76 5.75V21h-4v-5.2c0-1.24-.02-2.83-1.83-2.83-1.83 0-2.11 1.35-2.11 2.74V21h-4z"/></svg></a></div></div>
-    <div><h4 data-en="Destinations" data-fr="Destinations" data-zh="目的地">Destinations</h4><a href="paris.html" data-en="Paris" data-fr="Paris" data-zh="巴黎">Paris</a><a href="saison-ski-2026-2027.html" data-en="The Alps" data-fr="Les Alpes" data-zh="阿尔卑斯">The Alps</a><a href="riviera.html" data-en="The Riviera" data-fr="La Riviera" data-zh="蔚蓝海岸">The Riviera</a><a href="ocean-indien.html" data-en="Indian Ocean" data-fr="Océan Indien" data-zh="印度洋">Indian Ocean</a></div>
-    <div><h4 data-en="Seasons" data-fr="Saisons" data-zh="当季">Seasons</h4><a href="saison-ski-2026-2027.html" data-en="The ski season" data-fr="La saison de ski" data-zh="滑雪季">The ski season</a><a href="formule-1.html" data-en="The Grand Prix" data-fr="Le Grand Prix" data-zh="摩纳哥大奖赛">The Grand Prix</a></div>
-    <div><h4 data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</h4><a href="professionals.html" data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</a><a href="companies.html" data-en="Companies" data-fr="Entreprises" data-zh="企业">Companies</a></div>
+    <div><h4 data-en="Destinations" data-fr="Destinations" data-zh="目的地">Destinations</h4><a href="paris" data-en="Paris" data-fr="Paris" data-zh="巴黎">Paris</a><a href="saison-ski-2026-2027" data-en="The Alps" data-fr="Les Alpes" data-zh="阿尔卑斯">The Alps</a><a href="riviera" data-en="The Riviera" data-fr="La Riviera" data-zh="蔚蓝海岸">The Riviera</a><a href="ocean-indien" data-en="Indian Ocean" data-fr="Océan Indien" data-zh="印度洋">Indian Ocean</a></div>
+    <div><h4 data-en="Seasons" data-fr="Saisons" data-zh="当季">Seasons</h4><a href="saison-ski-2026-2027" data-en="The ski season" data-fr="La saison de ski" data-zh="滑雪季">The ski season</a><a href="formule-1" data-en="The Grand Prix" data-fr="Le Grand Prix" data-zh="摩纳哥大奖赛">The Grand Prix</a></div>
+    <div><h4 data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</h4><a href="professionals" data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</a><a href="companies" data-en="Companies" data-fr="Entreprises" data-zh="企业">Companies</a></div>
     <div class="joindre"><h4 data-en="Contact" data-fr="Contact" data-zh="联系我们">Contact</h4><p><span>WhatsApp</span><a href="https://wa.me/33613850733">+33 (0)6 13 85 07 33</a></p><p><span data-en="Email" data-fr="E-mail" data-zh="邮箱">Email</span><a href="#" data-u="contact" data-d="unseenconciergerie.com">contact&#64;unseenconciergerie.com</a></p><p><span>Instagram</span><a href="https://instagram.com/unseen.conciergerie">@unseen.conciergerie</a></p><p><span>LinkedIn</span><a href="https://www.linkedin.com/company/unseen-conciergerie">UNSEEN.</a></p></div>
   </div>
   <div class="legal">
     <div><strong>UNSEEN.</strong> <span data-en="Conciergerie de luxe. Sole trader registered in France." data-fr="Conciergerie de luxe. Entreprise individuelle immatriculée en France." data-zh="私人奢华礼宾服务。法国注册个体企业。">Conciergerie de luxe. Sole trader registered in France.</span><br>SIREN 999 356 587 &nbsp; SIRET 999 356 587 00017 &nbsp; APE 96.09Z</div>
-    <div><a href="legal.html" data-en="Legal notice, terms and privacy" data-fr="Mentions légales, conditions et confidentialité" data-zh="法律声明、条款与隐私政策">Legal notice, terms and privacy</a><br>&copy; 2026 UNSEEN. <span data-en="All rights reserved." data-fr="Tous droits réservés." data-zh="版权所有。">All rights reserved.</span></div>
+    <div><a href="legal" data-en="Legal notice, terms and privacy" data-fr="Mentions légales, conditions et confidentialité" data-zh="法律声明、条款与隐私政策">Legal notice, terms and privacy</a><br>&copy; 2026 UNSEEN. <span data-en="All rights reserved." data-fr="Tous droits réservés." data-zh="版权所有。">All rights reserved.</span></div>
   </div>
 </div></footer>
 
@@ -482,10 +570,29 @@ document.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
 b.addEventListener('touchend',function(e){e.preventDefault();b.click();},{passive:false});})();
 </script>
 <script>/* Adresses e-mail reconstituées à l'ouverture (protection contre les robots) */document.querySelectorAll('a[data-u]').forEach(function(a){a.href='mailto:'+a.dataset.u+'\u0040'+a.dataset.d+(a.dataset.q||'');});</script>
-<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e276d22355ad4ef6a0ed2be285d84a83"}'></script><!-- End Cloudflare Web Analytics -->
+<!-- Cloudflare Web Analytics --><!-- End Cloudflare Web Analytics -->
 <script>
 // Barre du haut : transparente sur la photo, blanche dès qu'on descend
 (function(){var bar=document.getElementById('bar');function maj(){bar.classList.toggle('solide',window.pageYOffset>40);}
 maj();window.addEventListener('scroll',maj,{passive:true});})();
-</script></body>
+</script><script>
+(function(){
+  var lis=document.querySelectorAll('#dl-liste li'),ph=document.querySelectorAll('#dl-photo .vue');
+  if(!lis.length)return;
+  var cur=0,timer=null,touche=false;
+  function va(i){
+    cur=i;
+    lis.forEach(function(l,k){l.classList.toggle('on',k===i);});
+    ph.forEach(function(p,k){p.classList.toggle('on',k===i);});
+  }
+  lis.forEach(function(li,i){
+    li.addEventListener('mouseenter',function(){touche=true;va(i);});
+    li.addEventListener('click',function(){touche=true;va(i);});
+  });
+  /* défilement doux : l'image suivante toutes les 5 secondes, jusqu'à ce que la personne touche la liste */
+  timer=setInterval(function(){if(touche){clearInterval(timer);return;}va((cur+1)%lis.length);},5000);
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e276d22355ad4ef6a0ed2be285d84a83"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
 </html>

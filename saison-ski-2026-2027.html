@@ -6,9 +6,9 @@
 <title>Luxury Ski Concierge 2026-2027: Courchevel, Megève | UNSEEN.</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="UNSEEN.">
-<meta property="og:url" content="https://unseenconciergerie.com/saison-ski-2026-2027.html">
+<meta property="og:url" content="https://unseenconciergerie.com/saison-ski-2026-2027">
 <meta property="og:title" content="Luxury Ski Concierge 2026-2027: Courchevel, Megève | UNSEEN.">
-<meta property="og:description" content="UNSEEN. in the Alps for winter 2026-2027. Courchevel, Megève, Val d&#x27;Isère, Val Thorens, Méribel, Gstaad. Chalets, altitude dining, private transport, arranged a season ahead.">
+<meta property="og:description" content="UNSEEN. in the Alps for winter 2026-2027. Courchevel, Megève, Val d&#x27;Isère, Méribel, Gstaad, St. Moritz. Chalets, altitude dining, private transport, arranged a season ahead.">
 <meta property="og:image" content="https://unseenconciergerie.com/img/og-saison-ski-2026-2027.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -16,8 +16,8 @@
 <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="description" content="UNSEEN. in the Alps for winter 2026-2027. Courchevel, Megève, Val d'Isère, Val Thorens, Méribel, Gstaad. Chalets, altitude dining, private transport, arranged a season ahead.">
-<link rel="canonical" href="https://unseenconciergerie.com/saison-ski-2026-2027.html">
+<meta name="description" content="UNSEEN. in the Alps for winter 2026-2027. Courchevel, Megève, Val d'Isère, Méribel, Gstaad, St. Moritz. Chalets, altitude dining, private transport, arranged a season ahead.">
+<link rel="canonical" href="https://unseenconciergerie.com/saison-ski-2026-2027">
 <link rel="stylesheet" href="fonts.css">
 <style>
 :root{
@@ -301,18 +301,86 @@ footer a{border:0}
 /* grilles toujours régulières : six éléments = trois par ligne */
 .svc.six{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:900px){section:not(.sable):not(.sombre) .seasons a{background:var(--sable)}}
-</style></head>
+</style><style>
+/* ===== maquette 27 : encore un peu plus petit ===== */
+@media(min-width:901px){
+  :root{--max:1060px}
+  .hero{min-height:56vh}
+  .hero-in{padding:100px var(--pad) 56px}
+  .hero-body h1{font-size:clamp(26px,3.1vw,40px)}
+  .hero-body p{font-size:16px;margin-top:16px}
+  section{padding:64px 0}
+  h2{font-size:clamp(24px,2.5vw,33px);margin-bottom:12px}
+  .lede{font-size:16px}
+  .btn{padding:13px 24px;font-size:12px}
+}
+/* stations : 3 par 3 à la suite, comme avant (photo, pays, nom, phrase), sans ligne de séparation */
+.srow{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 34px;margin-top:34px}
+.sitem .sph{aspect-ratio:4/5;margin-bottom:18px}
+.sitem .tag{display:block}
+.sitem h3{font-size:20px;margin-bottom:8px}
+.sitem p{font-size:15px}
+@media(max-width:900px){.srow{display:flex}}
+
+.ce-que{list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin-top:30px}
+.ce-que li{display:grid;grid-template-columns:34px 1fr;gap:0 8px;padding:18px 0;border-top:1px solid rgba(255,255,255,.16)}
+.ce-que .k{font-size:12.5px;font-weight:600;color:var(--accent);padding-top:4px}
+.ce-que h3{font-size:18px;font-weight:800;letter-spacing:-.01em;margin-bottom:4px}
+.ce-que p{font-size:15px;line-height:1.55;color:#CFC8CA}
+@media(max-width:700px){.ce-que{grid-template-columns:1fr}}
+</style>
+<style>
+.dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.95fr);gap:64px;align-items:stretch;margin-top:34px}
+.dl-liste{list-style:none;border-top:1px solid #000}
+.dl-liste li{display:grid;grid-template-columns:40px 110px minmax(0,1fr);align-items:baseline;padding:20px 0;border-bottom:1px solid rgba(0,0,0,.14);cursor:pointer}
+.dl-liste picture,.dl-liste p{display:none}
+.dl-liste .k{font-size:13px;font-weight:600;color:var(--accent)}
+.dl-liste .t{font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:#8a8183}
+.dl-liste h3{font-size:24px;font-weight:800;letter-spacing:-.015em;color:#9A9092;transition:color .25s;margin:0}
+.dl-liste li.on h3,.dl-liste li:hover h3{color:#000}
+.dl-photo{position:relative;min-height:480px;overflow:hidden;background:#141316;color:#fff}
+.dl-photo .vue{position:absolute;inset:0;opacity:0;transition:opacity .6s;margin:0}
+.dl-photo .vue.on{opacity:1}
+.dl-photo picture{position:absolute;inset:0}
+.dl-photo img{width:100%;height:100%;object-fit:cover}
+.dl-photo .vue:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,19,22,0) 50%,rgba(20,19,22,.82) 100%)}
+.dl-photo figcaption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:26px 30px 28px}
+.dl-photo figcaption .tag{display:block;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;color:#E6E1E2;margin-bottom:8px}
+.dl-photo figcaption p{font-size:15.5px;line-height:1.6;color:#EEE8E9;max-width:440px;margin:0}
+@media(max-width:900px){
+  .dl{display:block}
+  .dl-photo{display:none}
+  .dl-liste{display:flex;overflow-x:auto;gap:12px;margin:0 calc(var(--pad) * -1);padding:0 var(--pad) 8px;scroll-snap-type:x mandatory;scroll-padding-left:var(--pad);scrollbar-width:none;border-top:0}
+  .dl-liste::-webkit-scrollbar{display:none}
+  .dl-liste li{flex:0 0 80%;scroll-snap-align:start;display:block;padding:0 0 20px;border:0;background:#fff;cursor:default}
+  .dl-liste picture{display:block;aspect-ratio:4/3;overflow:hidden;margin-bottom:16px}
+  .dl-liste picture img{width:100%;height:100%;object-fit:cover}
+  .dl-liste .k{display:none}
+  .dl-liste .t,.dl-liste h3,.dl-liste p{display:block;padding:0 18px}
+  .dl-liste h3{font-size:22px;color:#000;margin-top:6px}
+  .dl-liste p{margin-top:8px;font-size:15px;line-height:1.6;color:#5C5556}
+}
+</style>
+<style>
+@media(max-width:900px){
+  .dl-liste picture{position:relative;aspect-ratio:4/3;display:block;height:auto}
+  .dl-liste picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+}
+</style>
+<style>.langs{flex-shrink:0;white-space:nowrap}.langs button{white-space:nowrap}</style>
+<style>@media(max-width:600px){nav.volet > a.g{font-size:25.5px!important}nav.volet > a.p{font-size:15.5px!important}div.bas > a{font-size:15px!important}div.hero-body > h1{font-size:25.5px!important}div.hero-body > p{font-size:16.5px!important}div.head > h2{font-size:22px!important}div.head > p.lede{font-size:16px!important}li.on > div > h3{font-size:19px!important}ul.dl-liste > li > div > h3{font-size:19px!important}figcaption > p{font-size:15px!important}ol.ce-que > li > div > h3{font-size:15.5px!important}}</style>
+</head>
 <body>
 
 <header class="bar" id="bar"><div class="bar-in">
-  <a class="mark" href="index.html">UNSEEN.</a>
-  <nav><a class="l" href="index.html#services" data-en="Services" data-fr="Services" data-zh="服务">Services</a><a class="l" href="index.html#destinations" data-en="Destinations" data-fr="Destinations" data-zh="目的地">Destinations</a><a class="l" href="index.html#now" data-en="Seasons" data-fr="Saisons" data-zh="当季">Seasons</a><a class="l" href="index.html#contact" data-en="Contact" data-fr="Contact" data-zh="联系我们">Contact</a></nav>
-  <div class="cote"><a class="l" href="professionals.html" data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</a><a class="l" href="companies.html" data-en="Companies" data-fr="Entreprises" data-zh="企业">Companies</a><div class="langs"><button type="button" id="btn-en" data-l="en" aria-pressed="true">EN</button><span>/</span><button type="button" id="btn-fr" data-l="fr" aria-pressed="false">FR</button><span>/</span><button type="button" id="btn-zh" data-l="zh" aria-pressed="false" lang="zh">中文</button></div></div>
+  <a class="mark" href="/">UNSEEN.</a>
+  <nav><a class="l" href="/#services" data-en="Services" data-fr="Services" data-zh="服务">Services</a><a class="l" href="/#destinations" data-en="Destinations" data-fr="Destinations" data-zh="目的地">Destinations</a><a class="l" href="/#now" data-en="Seasons" data-fr="Saisons" data-zh="当季">Seasons</a><a class="l" href="companies" data-en="Companies" data-fr="Entreprises" data-zh="企业服务">Companies</a><a class="l" href="/#contact" data-en="Contact" data-fr="Contact" data-zh="联系我们">Contact</a></nav>
+  <div class="cote"><a class="l" href="professionals" data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</a><div class="langs"><button type="button" id="btn-en" data-l="en" aria-pressed="true">EN</button><span>/</span><button type="button" id="btn-fr" data-l="fr" aria-pressed="false">FR</button><span>/</span><button type="button" id="btn-zh" data-l="zh" aria-pressed="false" lang="zh">中文</button></div></div>
   <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="volet"><span></span><span></span><span></span></button>
 </div></header>
 <nav class="volet" id="volet" aria-hidden="true">
-  <a class="g" href="index.html#services" data-en="Services" data-fr="Services" data-zh="服务">Services</a><a class="g" href="index.html#destinations" data-en="Destinations" data-fr="Destinations" data-zh="目的地">Destinations</a><a class="g" href="index.html#now" data-en="Seasons" data-fr="Saisons" data-zh="当季">Seasons</a><a class="g" href="index.html#contact" data-en="Contact" data-fr="Contact" data-zh="联系我们">Contact</a>
-  <span class="q" data-en="Travel professional?" data-fr="Vous êtes professionnel du voyage ?" data-zh="您是旅游业专业人士？">Travel professional?</span><a class="p" href="professionals.html" data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</a><a class="p" href="companies.html" data-en="Companies" data-fr="Entreprises" data-zh="企业">Companies</a>
+  <a class="g" href="/#services" data-en="Services" data-fr="Services" data-zh="服务">Services</a><a class="g" href="/#destinations" data-en="Destinations" data-fr="Destinations" data-zh="目的地">Destinations</a><a class="g" href="/#now" data-en="Seasons" data-fr="Saisons" data-zh="当季">Seasons</a><a class="g" href="companies" data-en="Companies" data-fr="Entreprises" data-zh="企业服务">Companies</a><a class="g" href="/#contact" data-en="Contact" data-fr="Contact" data-zh="联系我们">Contact</a>
+  <span class="q" data-en="Travel professional?" data-fr="Vous êtes professionnel du voyage ?" data-zh="您是旅游业专业人士？">Travel professional?</span><a class="p" href="professionals" data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</a>
   <div class="bas"><a href="https://wa.me/33613850733">WhatsApp</a><a href="#" data-u="contact" data-d="unseenconciergerie.com">contact&#64;unseenconciergerie.com</a></div>
 </nav>
 
@@ -328,11 +396,11 @@ footer a{border:0}
     <div class="hero-desc" data-en="Winter 2026–2027" data-fr="Hiver 2026-2027" data-zh="2026–2027 冬季">Winter 2026–2027</div>
     <div class="hero-body">
       <h1 data-en="The season, arranged before it starts." data-fr="La saison, préparée avant même qu&#x27;elle ne commence." data-zh="滑雪季，提前为您安排妥当。">The season, arranged before it starts.</h1>
-      <p data-en="Courchevel in late December. Gstaad the week after. A late addition to Val d'Isère, three days before the children arrive. We hold the season a step ahead, so nothing is left to chance once you're there." data-fr="Courchevel fin décembre, Gstaad la semaine suivante, puis Val d&#x27;Isère ajouté au dernier moment, trois jours avant l&#x27;arrivée des enfants. Nous gardons une longueur d&#x27;avance sur la saison, pour que rien ne soit laissé au hasard une fois sur place." data-zh="十二月下旬在库舍维尔，下一周去格施塔德，孩子们抵达前三天，又临时加上瓦勒迪泽尔。我们始终比雪季快一步，让您到了之后，一切都不靠运气。">Courchevel in late December. Gstaad the week after. A late addition to Val d'Isère, three days before the children arrive. We hold the season a step ahead, so nothing is left to chance once you're there.</p>
+      <p data-en="Courchevel in late December. Gstaad the week after. A late addition to Val d'Isère, three days before the children arrive. We hold the season a step ahead, so nothing is left to chance once you're there." data-fr="Un chalet à Courchevel pour Noël, quelques jours à Gstaad en janvier, une station ajoutée au dernier moment : nous préparons votre hiver à l&#x27;avance, pour que tout soit prêt le jour où vous arrivez." data-zh="十二月下旬在库舍维尔，下一周去格施塔德，孩子们抵达前三天，又临时加上瓦勒迪泽尔。我们始终比雪季快一步，让您到了之后，一切都不靠运气。">Courchevel in late December. Gstaad the week after. A late addition to Val d'Isère, three days before the children arrive. We hold the season a step ahead, so nothing is left to chance once you're there.</p>
     </div>
     <div class="cta-row">
       <a class="btn btn-accent" href="https://wa.me/33613850733" data-en="Enquire on WhatsApp" data-fr="Nous écrire sur WhatsApp" data-zh="WhatsApp咨询">Enquire on WhatsApp</a>
-      <a class="btn" href="index.html#contact" data-en="Tell us your dates" data-fr="Indiquez-nous vos dates" data-zh="告诉我们您的行程日期">Tell us your dates</a>
+      <a class="btn" href="/#contact" data-en="Tell us your dates" data-fr="Indiquez-nous vos dates" data-zh="告诉我们您的行程日期">Tell us your dates</a>
     </div>
   </div>
 </div>
@@ -342,7 +410,7 @@ footer a{border:0}
     <div class="head">
       <div class="eyebrow"><span class="n">01</span><span class="t" data-en="Why now" data-fr="Pourquoi maintenant" data-zh="为什么现在预订">Why now</span></div>
       <h2 data-en="Booked months before the first snowfall." data-fr="Tout se réserve des mois avant les premières neiges." data-zh="早在第一场雪落下前，便已订满。">Booked months before the first snowfall.</h2>
-      <p class="lede" data-en="The best chalets, the best tables at altitude, the best transfers: all of it is taken months in advance. We work the season from October, so your name is already on the list when you decide to come." data-fr="Les plus beaux chalets, les meilleures tables d&#x27;altitude, les transferts les plus pratiques : tout se réserve des mois à l&#x27;avance. Nous préparons la saison dès octobre, pour que votre nom figure déjà sur la liste le jour où vous décidez de venir." data-zh="最好的木屋别墅、最好的高山餐厅、最好的接送安排，往往提前数月就已订满。我们从十月开始筹备整个雪季，让您决定启程的那一刻，您的名字早已在名单之上。">The best chalets, the best tables at altitude, the best transfers: all of it is taken months in advance. We work the season from October, so your name is already on the list when you decide to come.</p>
+      <p class="lede" data-en="The best chalets, the best tables at altitude, the best transfers: all of it is taken months in advance. We work the season from October, so your name is already on the list when you decide to come." data-fr="Les plus beaux chalets, les tables d&#x27;altitude et les moniteurs privés partent des mois à l&#x27;avance. Nous préparons la saison dès octobre : nous savons ce qui reste libre, et nous réservons dès que vous confirmez vos dates." data-zh="最好的木屋别墅、最好的高山餐厅、最好的接送安排，往往提前数月就已订满。我们从十月开始筹备整个雪季，让您决定启程的那一刻，您的名字早已在名单之上。">The best chalets, the best tables at altitude, the best transfers: all of it is taken months in advance. We work the season from October, so your name is already on the list when you decide to come.</p>
     </div>
   </div>
 </section>
@@ -353,71 +421,21 @@ footer a{border:0}
       <div class="eyebrow"><span class="n">02</span><span class="t" data-en="Destinations" data-fr="Destinations" data-zh="目的地">Destinations</span></div>
       <h2 data-en="Six addresses, one season." data-fr="Six adresses, une seule saison." data-zh="六处雪地，同一个雪季。">Six addresses, one season.</h2>
     </div>
-    <div class="srow">
-      <article class="sitem">
-        <div class="sph"><picture><source type="image/webp" srcset="img/ski-courchevel.webp"><img src="img/ski-courchevel.jpg" alt="Courchevel 1850 at sunset" data-alt-en="Courchevel 1850 at sunset" data-alt-fr="Courchevel 1850 au coucher du soleil" data-alt-zh="日落时分的库舍维尔1850" loading="lazy"></picture></div>
-        <hr class="rule-accent">
-        <span class="tag" data-en="France" data-fr="France" data-zh="法国">France</span>
-        <h3>Courchevel</h3>
-        <p data-en="The reference. 1850 for the address, the altitude restaurants, the boutiques that stay open past dinner." data-fr="La référence. Courchevel 1850 pour le prestige, les restaurants d&#x27;altitude, et des boutiques ouvertes bien après le dîner." data-zh="标杆之选。库舍维尔1850的顶级地段、高山餐厅，以及晚餐后仍在营业的精品店。">The reference. 1850 for the address, the altitude restaurants, the boutiques that stay open past dinner.</p>
-      </article>
-      <article class="sitem">
-        <div class="sph"><picture><source type="image/webp" srcset="img/ski-megeve.webp"><img src="img/ski-megeve.jpg" alt="The village of Megève under snow" data-alt-en="The village of Megève under snow" data-alt-fr="Le village de Megève sous la neige" data-alt-zh="雪中的梅杰夫小镇" loading="lazy"></picture></div>
-        <hr class="rule-accent">
-        <span class="tag" data-en="France" data-fr="France" data-zh="法国">France</span>
-        <h3>Megève</h3>
-        <p data-en="A village built around its reputation, not around visitors. Quieter, closer to Geneva, no less exacting." data-fr="Un vrai village, qui a bâti sa réputation sans courir après les visiteurs. Plus discret, plus proche de Genève, tout aussi exigeant." data-zh="一个靠口碑而非游客维系的小镇。更安静，离日内瓦更近，同样一丝不苟。">A village built around its reputation, not around visitors. Quieter, closer to Geneva, no less exacting.</p>
-      </article>
-      <article class="sitem">
-        <div class="sph"><picture><source type="image/webp" srcset="img/ski-valdisere.webp"><img src="img/ski-valdisere.jpg" alt="Val d'Isère slopes at high altitude" data-alt-en="Val d'Isère slopes at high altitude" data-alt-fr="Les pistes de Val d'Isère en haute altitude" data-alt-zh="高海拔的瓦勒迪泽尔雪道" loading="lazy"></picture></div>
-        <hr class="rule-accent">
-        <span class="tag" data-en="France" data-fr="France" data-zh="法国">France</span>
-        <h3 data-en="Val d'Isère" data-fr="Val d'Isère" data-zh="瓦勒迪泽尔">Val d'Isère</h3>
-        <p data-en="High altitude, early snow, a nightlife that runs until the lifts open again." data-fr="La haute altitude, une neige qui arrive tôt, et des nuits qui se prolongent jusqu&#x27;à l&#x27;ouverture des remontées." data-zh="海拔高、降雪早，夜生活一直持续到缆车重新开启。">High altitude, early snow, a nightlife that runs until the lifts open again.</p>
-      </article>
-      <article class="sitem">
-        <div class="sph"><picture><source type="image/webp" srcset="img/ski-valthorens.webp"><img src="img/ski-valthorens.jpg" alt="Val Thorens, the highest resort in Europe" data-alt-en="Val Thorens, the highest resort in Europe" data-alt-fr="Val Thorens, la station la plus haute d'Europe" data-alt-zh="欧洲海拔最高的瓦尔托朗斯滑雪场" loading="lazy"></picture></div>
-        <hr class="rule-accent">
-        <span class="tag" data-en="France" data-fr="France" data-zh="法国">France</span>
-        <h3 data-en="Val Thorens" data-fr="Val Thorens" data-zh="瓦尔托朗斯">Val Thorens</h3>
-        <p data-en="Europe's highest resort. For skiing that starts at the door and doesn't stop at lunch." data-fr="La plus haute station d&#x27;Europe, pour chausser les skis devant sa porte et skier jusqu&#x27;au soir." data-zh="欧洲海拔最高的滑雪胜地。出门即可滑雪，正午也不停歇。">Europe's highest resort. For skiing that starts at the door and doesn't stop at lunch.</p>
-      </article>
-      <article class="sitem">
-        <div class="sph"><picture><source type="image/webp" srcset="img/ski-meribel.webp"><img src="img/ski-meribel.jpg" alt="Méribel at the centre of the Three Valleys" data-alt-en="Méribel at the centre of the Three Valleys" data-alt-fr="Méribel au cœur des Trois Vallées" data-alt-zh="三峡谷中心地带的梅里贝尔" loading="lazy"></picture></div>
-        <hr class="rule-accent">
-        <span class="tag" data-en="France" data-fr="France" data-zh="法国">France</span>
-        <h3 data-en="Méribel" data-fr="Méribel" data-zh="梅里贝尔">Méribel</h3>
-        <p data-en="The centre of the Three Valleys, English-speaking by habit, chalets built for entertaining." data-fr="Le cœur des Trois Vallées, une clientèle très internationale, et des chalets faits pour recevoir." data-zh="三峡谷的中心地带，惯用英语接待，木屋别墅专为待客而建。">The centre of the Three Valleys, English-speaking by habit, chalets built for entertaining.</p>
-      </article>
-      <article class="sitem">
-        <div class="sph"><picture><source type="image/webp" srcset="img/ski-gstaad.webp"><img src="img/ski-gstaad.jpg" alt="The village of Gstaad in Switzerland" data-alt-en="The village of Gstaad in Switzerland" data-alt-fr="Le village de Gstaad en Suisse" data-alt-zh="瑞士格施塔德小镇" loading="lazy"></picture></div>
-        <hr class="rule-accent">
-        <span class="tag" data-en="Switzerland" data-fr="Suisse" data-zh="瑞士">Switzerland</span>
-        <h3>Gstaad</h3>
-        <p data-en="Switzerland's quiet version of exclusive. Fewer people, longer dinners." data-fr="Le luxe à la suisse, tout en discrétion. Moins de monde, et des dîners qui s&#x27;éternisent." data-zh="瑞士式的低调尊贵。人少，晚餐时光更长。">Switzerland's quiet version of exclusive. Fewer people, longer dinners.</p>
-      </article>
-    </div>
-  </div>
+    <div class="dl"><ul class="dl-liste" id="dl-liste"><li data-i="0" class="on"><picture><source type="image/webp" srcset="img/ski-courchevel.webp"><img src="img/ski-courchevel.jpg" alt="Courchevel 1850 at sunset" data-alt-en="Courchevel 1850 at sunset" data-alt-fr="Courchevel 1850 au coucher du soleil" data-alt-zh="日落时分的库舍维尔1850"></picture><span class="k">01</span><span class="t" data-en="France" data-fr="France" data-zh="法国">France</span><div><h3>Courchevel</h3><p data-en="The reference. 1850 for the address, the altitude restaurants, the boutiques that stay open past dinner." data-fr="La référence. Courchevel 1850 pour le prestige, les restaurants d&#x27;altitude, et des boutiques ouvertes bien après le dîner." data-zh="标杆之选。库舍维尔1850的顶级地段、高山餐厅，以及晚餐后仍在营业的精品店。">The reference. 1850 for the address, the altitude restaurants, the boutiques that stay open past dinner.</p></div></li><li data-i="1"><picture><source type="image/webp" srcset="img/ski-megeve.webp"><img src="img/ski-megeve.jpg" alt="The village of Megève under snow" data-alt-en="The village of Megève under snow" data-alt-fr="Le village de Megève sous la neige" data-alt-zh="雪中的梅杰夫小镇"></picture><span class="k">02</span><span class="t" data-en="France" data-fr="France" data-zh="法国">France</span><div><h3>Megève</h3><p data-en="A village built around its reputation, not around visitors. Quieter, closer to Geneva, no less exacting." data-fr="Un vrai village, qui a bâti sa réputation sans courir après les visiteurs. Plus discret, plus proche de Genève, tout aussi exigeant." data-zh="一个靠口碑而非游客维系的小镇。更安静，离日内瓦更近，同样一丝不苟。">A village built around its reputation, not around visitors. Quieter, closer to Geneva, no less exacting.</p></div></li><li data-i="2"><picture><source type="image/webp" srcset="img/ski-meribel.webp"><img src="img/ski-meribel.jpg" alt="Méribel at the centre of the Three Valleys" data-alt-en="Méribel at the centre of the Three Valleys" data-alt-fr="Méribel au cœur des Trois Vallées" data-alt-zh="三峡谷中心地带的梅里贝尔"></picture><span class="k">03</span><span class="t" data-en="France" data-fr="France" data-zh="法国">France</span><div><h3 data-en="Méribel" data-fr="Méribel" data-zh="梅里贝尔">Méribel</h3><p data-en="The centre of the Three Valleys, English-speaking by habit, chalets built for entertaining." data-fr="Le cœur des Trois Vallées, une clientèle très internationale, et des chalets faits pour recevoir." data-zh="三峡谷的中心地带，惯用英语接待，木屋别墅专为待客而建。">The centre of the Three Valleys, English-speaking by habit, chalets built for entertaining.</p></div></li><li data-i="3"><picture><source type="image/webp" srcset="img/ski-valdisere.webp"><img src="img/ski-valdisere.jpg" alt="Val d'Isère slopes at high altitude" data-alt-en="Val d'Isère slopes at high altitude" data-alt-fr="Les pistes de Val d'Isère en haute altitude" data-alt-zh="高海拔的瓦勒迪泽尔雪道"></picture><span class="k">04</span><span class="t" data-en="France" data-fr="France" data-zh="法国">France</span><div><h3 data-en="Val d'Isère" data-fr="Val d'Isère" data-zh="瓦勒迪泽尔">Val d'Isère</h3><p data-en="High altitude, early snow, a nightlife that runs until the lifts open again." data-fr="La haute altitude, une neige qui arrive tôt, et des nuits qui se prolongent jusqu&#x27;à l&#x27;ouverture des remontées." data-zh="海拔高、降雪早，夜生活一直持续到缆车重新开启。">High altitude, early snow, a nightlife that runs until the lifts open again.</p></div></li><li data-i="4"><picture><source type="image/webp" srcset="img/ski-gstaad.webp"><img src="img/ski-gstaad.jpg" alt="The village of Gstaad in Switzerland" data-alt-en="The village of Gstaad in Switzerland" data-alt-fr="Le village de Gstaad en Suisse" data-alt-zh="瑞士格施塔德小镇"></picture><span class="k">05</span><span class="t" data-en="Switzerland" data-fr="Suisse" data-zh="瑞士">Switzerland</span><div><h3>Gstaad</h3><p data-en="Switzerland's quiet version of exclusive. Fewer people, longer dinners." data-fr="Le luxe à la suisse, tout en discrétion. Moins de monde, et des dîners qui s&#x27;éternisent." data-zh="瑞士式的低调尊贵。人少，晚餐时光更长。">Switzerland's quiet version of exclusive. Fewer people, longer dinners.</p></div></li><li data-i="5"><picture><source type="image/webp" srcset="img/ski-saintmoritz.webp"><img src="img/ski-saintmoritz.jpg" alt="St. Moritz and its lake at dusk" data-alt-en="St. Moritz and its lake at dusk" data-alt-fr="Saint-Moritz et son lac au crépuscule" data-alt-zh="暮色中的圣莫里茨与湖泊"></picture><span class="k">06</span><span class="t" data-en="Switzerland" data-fr="Suisse" data-zh="瑞士">Switzerland</span><div><h3 data-en="St. Moritz" data-fr="Saint-Moritz" data-zh="圣莫里茨">St. Moritz</h3><p data-en="Where winter holidays began. Races and polo on the frozen lake, long lunches in the sun." data-fr="Là où sont nées les vacances d&#x27;hiver. Courses et polo sur le lac gelé, longs déjeuners au soleil." data-zh="冬季度假的发源地。冰湖上的赛马与马球，阳光下悠长的午餐。">Where winter holidays began. Races and polo on the frozen lake, long lunches in the sun.</p></div></li></ul><div class="dl-photo" id="dl-photo"><figure class="vue on"><picture><source type="image/webp" srcset="img/ski-courchevel.webp"><img src="img/ski-courchevel.jpg" alt="Courchevel 1850 at sunset" data-alt-en="Courchevel 1850 at sunset" data-alt-fr="Courchevel 1850 au coucher du soleil" data-alt-zh="日落时分的库舍维尔1850"></picture><figcaption><span class="tag" data-en="France" data-fr="France" data-zh="法国">France</span><p data-en="The reference. 1850 for the address, the altitude restaurants, the boutiques that stay open past dinner." data-fr="La référence. Courchevel 1850 pour le prestige, les restaurants d&#x27;altitude, et des boutiques ouvertes bien après le dîner." data-zh="标杆之选。库舍维尔1850的顶级地段、高山餐厅，以及晚餐后仍在营业的精品店。">The reference. 1850 for the address, the altitude restaurants, the boutiques that stay open past dinner.</p></figcaption></figure><figure class="vue"><picture><source type="image/webp" srcset="img/ski-megeve.webp"><img src="img/ski-megeve.jpg" alt="The village of Megève under snow" data-alt-en="The village of Megève under snow" data-alt-fr="Le village de Megève sous la neige" data-alt-zh="雪中的梅杰夫小镇"></picture><figcaption><span class="tag" data-en="France" data-fr="France" data-zh="法国">France</span><p data-en="A village built around its reputation, not around visitors. Quieter, closer to Geneva, no less exacting." data-fr="Un vrai village, qui a bâti sa réputation sans courir après les visiteurs. Plus discret, plus proche de Genève, tout aussi exigeant." data-zh="一个靠口碑而非游客维系的小镇。更安静，离日内瓦更近，同样一丝不苟。">A village built around its reputation, not around visitors. Quieter, closer to Geneva, no less exacting.</p></figcaption></figure><figure class="vue"><picture><source type="image/webp" srcset="img/ski-meribel.webp"><img src="img/ski-meribel.jpg" alt="Méribel at the centre of the Three Valleys" data-alt-en="Méribel at the centre of the Three Valleys" data-alt-fr="Méribel au cœur des Trois Vallées" data-alt-zh="三峡谷中心地带的梅里贝尔"></picture><figcaption><span class="tag" data-en="France" data-fr="France" data-zh="法国">France</span><p data-en="The centre of the Three Valleys, English-speaking by habit, chalets built for entertaining." data-fr="Le cœur des Trois Vallées, une clientèle très internationale, et des chalets faits pour recevoir." data-zh="三峡谷的中心地带，惯用英语接待，木屋别墅专为待客而建。">The centre of the Three Valleys, English-speaking by habit, chalets built for entertaining.</p></figcaption></figure><figure class="vue"><picture><source type="image/webp" srcset="img/ski-valdisere.webp"><img src="img/ski-valdisere.jpg" alt="Val d'Isère slopes at high altitude" data-alt-en="Val d'Isère slopes at high altitude" data-alt-fr="Les pistes de Val d'Isère en haute altitude" data-alt-zh="高海拔的瓦勒迪泽尔雪道"></picture><figcaption><span class="tag" data-en="France" data-fr="France" data-zh="法国">France</span><p data-en="High altitude, early snow, a nightlife that runs until the lifts open again." data-fr="La haute altitude, une neige qui arrive tôt, et des nuits qui se prolongent jusqu&#x27;à l&#x27;ouverture des remontées." data-zh="海拔高、降雪早，夜生活一直持续到缆车重新开启。">High altitude, early snow, a nightlife that runs until the lifts open again.</p></figcaption></figure><figure class="vue"><picture><source type="image/webp" srcset="img/ski-gstaad.webp"><img src="img/ski-gstaad.jpg" alt="The village of Gstaad in Switzerland" data-alt-en="The village of Gstaad in Switzerland" data-alt-fr="Le village de Gstaad en Suisse" data-alt-zh="瑞士格施塔德小镇"></picture><figcaption><span class="tag" data-en="Switzerland" data-fr="Suisse" data-zh="瑞士">Switzerland</span><p data-en="Switzerland's quiet version of exclusive. Fewer people, longer dinners." data-fr="Le luxe à la suisse, tout en discrétion. Moins de monde, et des dîners qui s&#x27;éternisent." data-zh="瑞士式的低调尊贵。人少，晚餐时光更长。">Switzerland's quiet version of exclusive. Fewer people, longer dinners.</p></figcaption></figure><figure class="vue"><picture><source type="image/webp" srcset="img/ski-saintmoritz.webp"><img src="img/ski-saintmoritz.jpg" alt="St. Moritz and its lake at dusk" data-alt-en="St. Moritz and its lake at dusk" data-alt-fr="Saint-Moritz et son lac au crépuscule" data-alt-zh="暮色中的圣莫里茨与湖泊"></picture><figcaption><span class="tag" data-en="Switzerland" data-fr="Suisse" data-zh="瑞士">Switzerland</span><p data-en="Where winter holidays began. Races and polo on the frozen lake, long lunches in the sun." data-fr="Là où sont nées les vacances d&#x27;hiver. Courses et polo sur le lac gelé, longs déjeuners au soleil." data-zh="冬季度假的发源地。冰湖上的赛马与马球，阳光下悠长的午餐。">Where winter holidays began. Races and polo on the frozen lake, long lunches in the sun.</p></figcaption></figure></div></div></div>
 </section>
 
 <section id="what" class="sec-dark">
   <div class="wrap">
     <div class="head">
       <div class="eyebrow"><span class="n">03</span><span class="t" data-en="What we arrange" data-fr="Ce qu'on organise" data-zh="我们为您安排">What we arrange</span></div>
-      <h2 data-en="Each resort, its own way." data-fr="À chaque station, son art de vivre." data-zh="每个雪场，都有自己的方式。">Each resort, its own way.</h2>
+      <h2 data-en="In every resort, what we arrange." data-fr="Dans chaque station, ce que nous organisons." data-zh="在每个雪场，我们为您安排。">In every resort, what we arrange.</h2>
     </div>
-    <div class="cats trois"><div class="cat"><div><span class="k2" data-en="Savoie" data-fr="Savoie" data-zh="萨瓦省">Savoie</span><h3 data-en="Courchevel" data-fr="Courchevel" data-zh="库舍维尔">Courchevel</h3></div><ul><li><span data-en="A chalet with staff at 1850, booked before the good ones are gone." data-fr="Un chalet avec personnel à 1850, réservé avant que les plus beaux ne soient pris." data-zh="库舍维尔1850配备管家的木屋，赶在好房被订走之前。">A chalet with staff at 1850, booked before the good ones are gone.</span></li><li><span data-en="Lunch at La Folie Douce on La Saulire." data-fr="Un déjeuner à La Folie Douce, sur La Saulire." data-zh="在萨利尔山顶的La Folie Douce午餐。">Lunch at La Folie Douce on La Saulire.</span></li><li><span data-en="A landing at the altiport, straight from Geneva." data-fr="Un atterrissage à l&#x27;altiport, directement depuis Genève." data-zh="从日内瓦直飞，降落在高山机场。">A landing at the altiport, straight from Geneva.</span></li></ul></div><div class="cat"><div><span class="k2" data-en="Haute-Savoie" data-fr="Haute-Savoie" data-zh="上萨瓦省">Haute-Savoie</span><h3 data-en="Megève" data-fr="Megève" data-zh="梅杰夫">Megève</h3></div><ul><li><span data-en="A palace hotel in the village, or a family chalet on Mont d&#x27;Arbois." data-fr="Un hôtel de luxe au village, ou un chalet familial sur le Mont d&#x27;Arbois." data-zh="村中的豪华酒店，或阿尔布瓦山上的家庭木屋。">A palace hotel in the village, or a family chalet on Mont d'Arbois.</span></li><li><span data-en="A horse-drawn sleigh through the village." data-fr="Une promenade en traîneau à cheval dans le village." data-zh="乘马拉雪橇穿过小村。">A horse-drawn sleigh through the village.</span></li><li><span data-en="A long lunch at an altitude restaurant." data-fr="Un long déjeuner dans un restaurant d&#x27;altitude." data-zh="在高山餐厅悠长午餐。">A long lunch at an altitude restaurant.</span></li></ul></div><div class="cat"><div><span class="k2" data-en="Tarentaise" data-fr="Tarentaise" data-zh="塔朗泰斯">Tarentaise</span><h3 data-en="Val d&#x27;Isère" data-fr="Val d&#x27;Isère" data-zh="瓦勒迪泽尔">Val d'Isère</h3></div><ul><li><span data-en="The afternoon party at La Folie Douce." data-fr="L&#x27;après-ski en musique à La Folie Douce." data-zh="在La Folie Douce的午后派对。">The afternoon party at La Folie Douce.</span></li><li><span data-en="A chalet at the foot of the slopes." data-fr="Un chalet au pied des pistes." data-zh="雪道脚下的木屋。">A chalet at the foot of the slopes.</span></li><li><span data-en="A private instructor from the first morning." data-fr="Un moniteur privé dès le premier matin." data-zh="从第一天早晨起的私人滑雪教练。">A private instructor from the first morning.</span></li></ul></div><div class="cat"><div><span class="k2" data-en="Three Valleys" data-fr="Trois Vallées" data-zh="三峡谷">Three Valleys</span><h3 data-en="Méribel" data-fr="Méribel" data-zh="梅里贝尔">Méribel</h3></div><ul><li><span data-en="A chalet built for entertaining." data-fr="Un chalet fait pour recevoir." data-zh="为款待宾客而建的木屋。">A chalet built for entertaining.</span></li><li><span data-en="A table at La Folie Douce Méribel." data-fr="Une table à La Folie Douce Méribel." data-zh="La Folie Douce梅里贝尔店的一张餐桌。">A table at La Folie Douce Méribel.</span></li><li><span data-en="Ski across the Three Valleys with a guide." data-fr="Les Trois Vallées à ski, avec un guide." data-zh="由向导带领，滑遍三峡谷。">Ski across the Three Valleys with a guide.</span></li></ul></div><div class="cat"><div><span class="k2" data-en="Highest resort" data-fr="Station la plus haute" data-zh="最高的雪场">Highest resort</span><h3 data-en="Val Thorens" data-fr="Val Thorens" data-zh="瓦尔托朗斯">Val Thorens</h3></div><ul><li><span data-en="A ski-in hotel, the slopes at the door." data-fr="Un hôtel skis aux pieds, les pistes devant la porte." data-zh="滑雪进出的酒店，出门即是雪道。">A ski-in hotel, the slopes at the door.</span></li><li><span data-en="Lunch at La Folie Douce Val Thorens." data-fr="Un déjeuner à La Folie Douce Val Thorens." data-zh="在La Folie Douce瓦尔托朗斯店午餐。">Lunch at La Folie Douce Val Thorens.</span></li><li><span data-en="High-altitude snow, from the first week to the last." data-fr="La neige d'altitude, de la première semaine à la dernière." data-zh="高海拔雪场，雪季从第一周持续到最后一周。">High-altitude snow, from the first week to the last.</span></li></ul></div><div class="cat"><div><span class="k2" data-en="Switzerland" data-fr="Suisse" data-zh="瑞士">Switzerland</span><h3 data-en="Gstaad" data-fr="Gstaad" data-zh="格施塔德">Gstaad</h3></div><ul><li><span data-en="A palace hotel, discreet and very Swiss." data-fr="Un palace discret, très suisse." data-zh="低调而地道的瑞士殿堂酒店。">A palace hotel, discreet and very Swiss.</span></li><li><span data-en="A helicopter to the Glacier 3000." data-fr="Un hélicoptère jusqu&#x27;au Glacier 3000." data-zh="乘直升机前往Glacier 3000冰川。">A helicopter to the Glacier 3000.</span></li><li><span data-en="Long dinners by the fire." data-fr="De longs dîners au coin du feu." data-zh="炉火旁悠长的晚餐。">Long dinners by the fire.</span></li></ul></div><div class="cat large"><div><span class="k2" data-en="Everywhere" data-fr="Partout" data-zh="全程">Everywhere</span><h3 data-en="Getting around" data-fr="Déplacements" data-zh="出行">Getting around</h3></div><ul><li><span data-en="A private driver from Geneva, Lyon or Chambéry." data-fr="Un chauffeur privé depuis Genève, Lyon ou Chambéry." data-zh="从日内瓦、里昂或尚贝里出发的私人专车。">A private driver from Geneva, Lyon or Chambéry.</span></li><li><span data-en="Transfers that don&#x27;t depend on the weather." data-fr="Des transferts qui ne dépendent pas de la météo." data-zh="不受天气影响的接送。">Transfers that don't depend on the weather.</span></li><li><span data-en="A helicopter between resorts." data-fr="Un hélicoptère d&#x27;une station à l&#x27;autre." data-zh="雪场之间乘直升机往来。">A helicopter between resorts.</span></li></ul></div></div>
+    <ol class="ce-que"><li><span class="k">01</span><div><h3 data-en="The chalet or the palace" data-fr="Le chalet ou le palace" data-zh="木屋别墅或奢华酒店">The chalet or the palace</h3><p data-en="Staff, a private chef, the shopping done before you arrive." data-fr="Personnel, chef privé, courses faites avant votre arrivée." data-zh="配备服务人员与私人厨师，入住前备好一切所需。">Staff, a private chef, the shopping done before you arrive.</p></div></li><li><span class="k">02</span><div><h3 data-en="The tables" data-fr="Les tables" data-zh="餐桌">The tables</h3><p data-en="Mountain restaurants, the chef&#x27;s table, the New Year&#x27;s Eve dinner." data-fr="Restaurant d&#x27;altitude, table du chef, réveillon du 31." data-zh="高山餐厅、主厨餐桌、跨年晚宴。">Mountain restaurants, the chef&#x27;s table, the New Year&#x27;s Eve dinner.</p></div></li><li><span class="k">03</span><div><h3 data-en="The evening" data-fr="La soirée" data-zh="夜晚">The evening</h3><p data-en="A private party at the chalet with a DJ, or a table at the club of the moment." data-fr="Une soirée privée au chalet avec DJ, ou une table dans le club du moment." data-zh="在木屋别墅举办配有DJ的私人派对，或在当季最热门的俱乐部预留卡座。">A private party at the chalet with a DJ, or a table at the club of the moment.</p></div></li><li><span class="k">04</span><div><h3 data-en="In your room" data-fr="En chambre" data-zh="客房服务">In your room</h3><p data-en="Champagne, fine wines and flowers delivered to the chalet or the hotel." data-fr="Champagne, grands vins et fleurs livrés au chalet ou à l&#x27;hôtel." data-zh="香槟、名酒与鲜花，直接送至木屋或酒店。">Champagne, fine wines and flowers delivered to the chalet or the hotel.</p></div></li><li><span class="k">05</span><div><h3 data-en="On the slopes" data-fr="Sur les pistes" data-zh="雪道之上">On the slopes</h3><p data-en="A private instructor, an off-piste guide, equipment fitted at the chalet." data-fr="Moniteur privé, guide hors-piste, matériel ajusté au chalet." data-zh="私人滑雪教练、野雪向导，雪具在木屋内调试妥当。">A private instructor, an off-piste guide, equipment fitted at the chalet.</p></div></li><li><span class="k">06</span><div><h3 data-en="Wellbeing" data-fr="Bien-être" data-zh="身心焕活">Wellbeing</h3><p data-en="A massage at the chalet, the spa on booking." data-fr="Massage au chalet, spa sur réservation." data-zh="木屋内按摩，水疗按需预约。">A massage at the chalet, the spa on booking.</p></div></li><li><span class="k">07</span><div><h3 data-en="The children" data-fr="Les enfants" data-zh="孩子们">The children</h3><p data-en="Ski lessons, a nanny, activities for the afternoon." data-fr="Cours de ski, nounou, activités pour l&#x27;après-midi." data-zh="滑雪课程、保姆照看，以及下午的活动安排。">Ski lessons, a nanny, activities for the afternoon.</p></div></li><li><span class="k">08</span><div><h3 data-en="Getting around" data-fr="Les déplacements" data-zh="出行">Getting around</h3><p data-en="A driver from Geneva, Zurich or Lyon, a helicopter between resorts, with a fallback if the weather changes." data-fr="Chauffeur depuis Genève, Zurich ou Lyon, hélicoptère d&#x27;une station à l&#x27;autre, avec une solution de repli si la météo change." data-zh="从日内瓦、苏黎世或里昂专车接送，雪场之间乘直升机往来，天气变化时另有备选方案。">A driver from Geneva, Zurich or Lyon, a helicopter between resorts, with a fallback if the weather changes.</p></div></li></ol>
+  
   </div>
 </section>
 
 
-
-<div class="mosaic reveal">
-  <figure><picture><source type="image/webp" srcset="img/ski-meribel.webp"><img src="img/ski-meribel.jpg" alt="Méribel chalet interior" data-alt-en="Méribel chalet interior" data-alt-fr="Intérieur d'un chalet à Méribel" data-alt-zh="梅里贝尔木屋别墅内部" loading="lazy"></picture></figure>
-  <figure><picture><source type="image/webp" srcset="img/ski-gstaad.webp"><img src="img/ski-gstaad.jpg" alt="Gstaad village street under snow" data-alt-en="Gstaad village street under snow" data-alt-fr="Rue du village de Gstaad sous la neige" data-alt-zh="雪中的格施塔德村庄街道" loading="lazy"></picture></figure>
-  <figure><picture><source type="image/webp" srcset="img/ski-valdisere.webp"><img src="img/ski-valdisere.jpg" alt="A rocky peak emerging from the clouds above Val d'Isère" data-alt-en="A rocky peak emerging from the clouds above Val d'Isère" data-alt-fr="Un sommet rocheux émergeant des nuages au-dessus de Val d'Isère" data-alt-zh="瓦勒迪泽尔上空云层中的岩石山峰" loading="lazy"></picture></figure>
-  <figure><picture><source type="image/webp" srcset="img/ski-valthorens.webp"><img src="img/ski-valthorens.jpg" alt="Val Thorens peaks and slopes" data-alt-en="Val Thorens peaks and slopes" data-alt-fr="Sommets et pistes de Val Thorens" data-alt-zh="瓦尔托朗斯的山峰与雪道" loading="lazy"></picture></figure>
-</div>
 
 <section class="sec-pale cta-band">
   <div class="wrap">
@@ -428,7 +446,7 @@ footer a{border:0}
     </div>
     <div class="cta-row">
       <a class="btn btn-accent" style="color:var(--blanc);border-color:var(--noir);background:var(--noir)" href="https://wa.me/33613850733" data-en="Enquire on WhatsApp" data-fr="Nous écrire sur WhatsApp" data-zh="WhatsApp咨询">Enquire on WhatsApp</a>
-      <a class="btn" style="color:var(--noir);border-color:var(--noir)" href="index.html#contact" data-en="Use the contact form" data-fr="Remplir le formulaire" data-zh="使用联系表单">Use the contact form</a>
+      <a class="btn" style="color:var(--noir);border-color:var(--noir)" href="/#contact" data-en="Use the contact form" data-fr="Remplir le formulaire" data-zh="使用联系表单">Use the contact form</a>
     </div>
   </div>
 </section>
@@ -436,14 +454,14 @@ footer a{border:0}
 <footer><div class="wrap">
   <div class="pied">
     <div><div class="mark">UNSEEN.</div><div class="curated">Curated by UNSEEN.</div><div class="reseaux"><a href="https://wa.me/33613850733" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.1 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a><a href="https://instagram.com/unseen.conciergerie" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/company/unseen-conciergerie" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-.95 1.83-1.95 3.76-1.95 4.02 0 4.76 2.5 4.76 5.75V21h-4v-5.2c0-1.24-.02-2.83-1.83-2.83-1.83 0-2.11 1.35-2.11 2.74V21h-4z"/></svg></a></div></div>
-    <div><h4 data-en="Destinations" data-fr="Destinations" data-zh="目的地">Destinations</h4><a href="paris.html" data-en="Paris" data-fr="Paris" data-zh="巴黎">Paris</a><a href="saison-ski-2026-2027.html" data-en="The Alps" data-fr="Les Alpes" data-zh="阿尔卑斯">The Alps</a><a href="riviera.html" data-en="The Riviera" data-fr="La Riviera" data-zh="蔚蓝海岸">The Riviera</a><a href="ocean-indien.html" data-en="Indian Ocean" data-fr="Océan Indien" data-zh="印度洋">Indian Ocean</a></div>
-    <div><h4 data-en="Seasons" data-fr="Saisons" data-zh="当季">Seasons</h4><a href="saison-ski-2026-2027.html" data-en="The ski season" data-fr="La saison de ski" data-zh="滑雪季">The ski season</a><a href="formule-1.html" data-en="The Grand Prix" data-fr="Le Grand Prix" data-zh="摩纳哥大奖赛">The Grand Prix</a></div>
-    <div><h4 data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</h4><a href="professionals.html" data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</a><a href="companies.html" data-en="Companies" data-fr="Entreprises" data-zh="企业">Companies</a></div>
+    <div><h4 data-en="Destinations" data-fr="Destinations" data-zh="目的地">Destinations</h4><a href="paris" data-en="Paris" data-fr="Paris" data-zh="巴黎">Paris</a><a href="saison-ski-2026-2027" data-en="The Alps" data-fr="Les Alpes" data-zh="阿尔卑斯">The Alps</a><a href="riviera" data-en="The Riviera" data-fr="La Riviera" data-zh="蔚蓝海岸">The Riviera</a><a href="ocean-indien" data-en="Indian Ocean" data-fr="Océan Indien" data-zh="印度洋">Indian Ocean</a></div>
+    <div><h4 data-en="Seasons" data-fr="Saisons" data-zh="当季">Seasons</h4><a href="saison-ski-2026-2027" data-en="The ski season" data-fr="La saison de ski" data-zh="滑雪季">The ski season</a><a href="formule-1" data-en="The Grand Prix" data-fr="Le Grand Prix" data-zh="摩纳哥大奖赛">The Grand Prix</a></div>
+    <div><h4 data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</h4><a href="professionals" data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</a><a href="companies" data-en="Companies" data-fr="Entreprises" data-zh="企业">Companies</a></div>
     <div class="joindre"><h4 data-en="Contact" data-fr="Contact" data-zh="联系我们">Contact</h4><p><span>WhatsApp</span><a href="https://wa.me/33613850733">+33 (0)6 13 85 07 33</a></p><p><span data-en="Email" data-fr="E-mail" data-zh="邮箱">Email</span><a href="#" data-u="contact" data-d="unseenconciergerie.com">contact&#64;unseenconciergerie.com</a></p><p><span>Instagram</span><a href="https://instagram.com/unseen.conciergerie">@unseen.conciergerie</a></p><p><span>LinkedIn</span><a href="https://www.linkedin.com/company/unseen-conciergerie">UNSEEN.</a></p></div>
   </div>
   <div class="legal">
     <div><strong>UNSEEN.</strong> <span data-en="Conciergerie de luxe. Sole trader registered in France." data-fr="Conciergerie de luxe. Entreprise individuelle immatriculée en France." data-zh="私人奢华礼宾服务。法国注册个体企业。">Conciergerie de luxe. Sole trader registered in France.</span><br>SIREN 999 356 587 &nbsp; SIRET 999 356 587 00017 &nbsp; APE 96.09Z</div>
-    <div><a href="legal.html" data-en="Legal notice, terms and privacy" data-fr="Mentions légales, conditions et confidentialité" data-zh="法律声明、条款与隐私政策">Legal notice, terms and privacy</a><br>&copy; 2026 UNSEEN. <span data-en="All rights reserved." data-fr="Tous droits réservés." data-zh="版权所有。">All rights reserved.</span></div>
+    <div><a href="legal" data-en="Legal notice, terms and privacy" data-fr="Mentions légales, conditions et confidentialité" data-zh="法律声明、条款与隐私政策">Legal notice, terms and privacy</a><br>&copy; 2026 UNSEEN. <span data-en="All rights reserved." data-fr="Tous droits réservés." data-zh="版权所有。">All rights reserved.</span></div>
   </div>
 </div></footer>
 <a class="wa" href="https://wa.me/33613850733" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.1 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
@@ -495,10 +513,29 @@ p.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(
 b.addEventListener('touchend',function(e){e.preventDefault();b.click();},{passive:false});})();
 </script>
 <script>/* Adresses e-mail reconstituées à l'ouverture (protection contre les robots) */document.querySelectorAll('a[data-u]').forEach(function(a){a.href='mailto:'+a.dataset.u+'\u0040'+a.dataset.d+(a.dataset.q||'');});</script>
-<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e276d22355ad4ef6a0ed2be285d84a83"}'></script><!-- End Cloudflare Web Analytics -->
+<!-- Cloudflare Web Analytics --><!-- End Cloudflare Web Analytics -->
 <script>
 // Barre du haut : transparente sur la photo, blanche dès qu'on descend
 (function(){var bar=document.getElementById('bar');function maj(){bar.classList.toggle('solide',window.pageYOffset>40);}
 maj();window.addEventListener('scroll',maj,{passive:true});})();
-</script></body>
+</script><script>
+(function(){
+  var lis=document.querySelectorAll('#dl-liste li'),ph=document.querySelectorAll('#dl-photo .vue');
+  if(!lis.length)return;
+  var cur=0,timer=null,touche=false;
+  function va(i){
+    cur=i;
+    lis.forEach(function(l,k){l.classList.toggle('on',k===i);});
+    ph.forEach(function(p,k){p.classList.toggle('on',k===i);});
+  }
+  lis.forEach(function(li,i){
+    li.addEventListener('mouseenter',function(){touche=true;va(i);});
+    li.addEventListener('click',function(){touche=true;va(i);});
+  });
+  /* défilement doux : l'image suivante toutes les 5 secondes, jusqu'à ce que la personne touche la liste */
+  timer=setInterval(function(){if(touche){clearInterval(timer);return;}va((cur+1)%lis.length);},5000);
+})();
+</script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e276d22355ad4ef6a0ed2be285d84a83"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
 </html>

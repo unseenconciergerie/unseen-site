@@ -6,7 +6,7 @@
 <title>Formula 1 Grand Prix Hospitality | UNSEEN.</title>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="UNSEEN.">
-<meta property="og:url" content="https://unseenconciergerie.com/formule-1.html">
+<meta property="og:url" content="https://unseenconciergerie.com/formule-1">
 <meta property="og:title" content="Formula 1 Grand Prix Hospitality | UNSEEN.">
 <meta property="og:description" content="UNSEEN. at the Formula 1 Grand Prix. Monaco, Las Vegas, Miami. Hospitality and paddock access, private transport, and tables for race week, arranged months ahead.">
 <meta property="og:image" content="https://unseenconciergerie.com/img/og-formule-1.jpg">
@@ -17,7 +17,7 @@
 <link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="description" content="UNSEEN. at the Formula 1 Grand Prix. Monaco, Las Vegas, Miami. Hospitality and paddock access, private transport, and tables for race week, arranged months ahead.">
-<link rel="canonical" href="https://unseenconciergerie.com/formule-1.html">
+<link rel="canonical" href="https://unseenconciergerie.com/formule-1">
 <link rel="stylesheet" href="fonts.css">
 <style>
 :root{
@@ -275,18 +275,32 @@ footer a{border:0}
 /* grilles toujours régulières : six éléments = trois par ligne */
 .svc.six{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:900px){section:not(.sable):not(.sombre) .seasons a{background:var(--sable)}}
-</style></head>
+</style><style>
+@media(min-width:901px){
+  :root{--max:1060px}
+  .hero{min-height:56vh}
+  .hero-in{padding:100px var(--pad) 56px}
+  .hero-body h1{font-size:clamp(26px,3.1vw,40px)}
+  .hero-body p{font-size:16px}
+  section{padding:64px 0}
+  h2{font-size:clamp(24px,2.5vw,33px)}
+  .lede{font-size:16px}
+}
+</style>
+<style>.langs{flex-shrink:0;white-space:nowrap}.langs button{white-space:nowrap}</style>
+<style>@media(max-width:600px){nav.volet > a.g{font-size:25.5px!important}nav.volet > a.p{font-size:15.5px!important}div.bas > a{font-size:15px!important}div.hero-body > h1{font-size:25.5px!important}div.hero-body > p{font-size:16.5px!important}div.head > h2{font-size:22px!important}div.head > p.lede{font-size:16px!important}article.sitem > h3{font-size:18px!important}article.sitem > p{font-size:15px!important}div.list-row > p{font-size:15.5px!important}}</style>
+</head>
 <body>
 
 <header class="bar" id="bar"><div class="bar-in">
-  <a class="mark" href="index.html">UNSEEN.</a>
-  <nav><a class="l" href="index.html#services" data-en="Services" data-fr="Services" data-zh="服务">Services</a><a class="l" href="index.html#destinations" data-en="Destinations" data-fr="Destinations" data-zh="目的地">Destinations</a><a class="l" href="index.html#now" data-en="Seasons" data-fr="Saisons" data-zh="当季">Seasons</a><a class="l" href="index.html#contact" data-en="Contact" data-fr="Contact" data-zh="联系我们">Contact</a></nav>
-  <div class="cote"><a class="l" href="professionals.html" data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</a><a class="l" href="companies.html" data-en="Companies" data-fr="Entreprises" data-zh="企业">Companies</a><div class="langs"><button type="button" id="btn-en" data-l="en" aria-pressed="true">EN</button><span>/</span><button type="button" id="btn-fr" data-l="fr" aria-pressed="false">FR</button><span>/</span><button type="button" id="btn-zh" data-l="zh" aria-pressed="false" lang="zh">中文</button></div></div>
+  <a class="mark" href="/">UNSEEN.</a>
+  <nav><a class="l" href="/#services" data-en="Services" data-fr="Services" data-zh="服务">Services</a><a class="l" href="/#destinations" data-en="Destinations" data-fr="Destinations" data-zh="目的地">Destinations</a><a class="l" href="/#now" data-en="Seasons" data-fr="Saisons" data-zh="当季">Seasons</a><a class="l" href="companies" data-en="Companies" data-fr="Entreprises" data-zh="企业服务">Companies</a><a class="l" href="/#contact" data-en="Contact" data-fr="Contact" data-zh="联系我们">Contact</a></nav>
+  <div class="cote"><a class="l" href="professionals" data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</a><div class="langs"><button type="button" id="btn-en" data-l="en" aria-pressed="true">EN</button><span>/</span><button type="button" id="btn-fr" data-l="fr" aria-pressed="false">FR</button><span>/</span><button type="button" id="btn-zh" data-l="zh" aria-pressed="false" lang="zh">中文</button></div></div>
   <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="volet"><span></span><span></span><span></span></button>
 </div></header>
 <nav class="volet" id="volet" aria-hidden="true">
-  <a class="g" href="index.html#services" data-en="Services" data-fr="Services" data-zh="服务">Services</a><a class="g" href="index.html#destinations" data-en="Destinations" data-fr="Destinations" data-zh="目的地">Destinations</a><a class="g" href="index.html#now" data-en="Seasons" data-fr="Saisons" data-zh="当季">Seasons</a><a class="g" href="index.html#contact" data-en="Contact" data-fr="Contact" data-zh="联系我们">Contact</a>
-  <span class="q" data-en="Travel professional?" data-fr="Vous êtes professionnel du voyage ?" data-zh="您是旅游业专业人士？">Travel professional?</span><a class="p" href="professionals.html" data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</a><a class="p" href="companies.html" data-en="Companies" data-fr="Entreprises" data-zh="企业">Companies</a>
+  <a class="g" href="/#services" data-en="Services" data-fr="Services" data-zh="服务">Services</a><a class="g" href="/#destinations" data-en="Destinations" data-fr="Destinations" data-zh="目的地">Destinations</a><a class="g" href="/#now" data-en="Seasons" data-fr="Saisons" data-zh="当季">Seasons</a><a class="g" href="companies" data-en="Companies" data-fr="Entreprises" data-zh="企业服务">Companies</a><a class="g" href="/#contact" data-en="Contact" data-fr="Contact" data-zh="联系我们">Contact</a>
+  <span class="q" data-en="Travel professional?" data-fr="Vous êtes professionnel du voyage ?" data-zh="您是旅游业专业人士？">Travel professional?</span><a class="p" href="professionals" data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</a>
   <div class="bas"><a href="https://wa.me/33613850733">WhatsApp</a><a href="#" data-u="contact" data-d="unseenconciergerie.com">contact&#64;unseenconciergerie.com</a></div>
 </nav>
 
@@ -306,7 +320,7 @@ footer a{border:0}
     </div>
     <div class="cta-row">
       <a class="btn btn-accent" href="https://wa.me/33613850733" data-en="Enquire on WhatsApp" data-fr="Nous écrire sur WhatsApp" data-zh="WhatsApp咨询">Enquire on WhatsApp</a>
-      <a class="btn" href="index.html#contact" data-en="Tell us which race" data-fr="Dites-nous quelle course" data-zh="告诉我们您想观看哪场比赛">Tell us which race</a>
+      <a class="btn" href="/#contact" data-en="Tell us which race" data-fr="Dites-nous quelle course" data-zh="告诉我们您想观看哪场比赛">Tell us which race</a>
     </div>
   </div>
 </div>
@@ -385,7 +399,7 @@ footer a{border:0}
     </div>
     <div class="cta-row">
       <a class="btn btn-accent" style="color:var(--blanc);border-color:var(--noir);background:var(--noir)" href="https://wa.me/33613850733" data-en="Enquire on WhatsApp" data-fr="Nous écrire sur WhatsApp" data-zh="WhatsApp咨询">Enquire on WhatsApp</a>
-      <a class="btn" style="color:var(--noir);border-color:var(--noir)" href="index.html#contact" data-en="Use the contact form" data-fr="Remplir le formulaire" data-zh="使用联系表单">Use the contact form</a>
+      <a class="btn" style="color:var(--noir);border-color:var(--noir)" href="/#contact" data-en="Use the contact form" data-fr="Remplir le formulaire" data-zh="使用联系表单">Use the contact form</a>
     </div>
   </div>
 </section>
@@ -393,14 +407,14 @@ footer a{border:0}
 <footer><div class="wrap">
   <div class="pied">
     <div><div class="mark">UNSEEN.</div><div class="curated">Curated by UNSEEN.</div><div class="reseaux"><a href="https://wa.me/33613850733" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.1 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a><a href="https://instagram.com/unseen.conciergerie" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></svg></a><a href="https://www.linkedin.com/company/unseen-conciergerie" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-.95 1.83-1.95 3.76-1.95 4.02 0 4.76 2.5 4.76 5.75V21h-4v-5.2c0-1.24-.02-2.83-1.83-2.83-1.83 0-2.11 1.35-2.11 2.74V21h-4z"/></svg></a></div></div>
-    <div><h4 data-en="Destinations" data-fr="Destinations" data-zh="目的地">Destinations</h4><a href="paris.html" data-en="Paris" data-fr="Paris" data-zh="巴黎">Paris</a><a href="saison-ski-2026-2027.html" data-en="The Alps" data-fr="Les Alpes" data-zh="阿尔卑斯">The Alps</a><a href="riviera.html" data-en="The Riviera" data-fr="La Riviera" data-zh="蔚蓝海岸">The Riviera</a><a href="ocean-indien.html" data-en="Indian Ocean" data-fr="Océan Indien" data-zh="印度洋">Indian Ocean</a></div>
-    <div><h4 data-en="Seasons" data-fr="Saisons" data-zh="当季">Seasons</h4><a href="saison-ski-2026-2027.html" data-en="The ski season" data-fr="La saison de ski" data-zh="滑雪季">The ski season</a><a href="formule-1.html" data-en="The Grand Prix" data-fr="Le Grand Prix" data-zh="摩纳哥大奖赛">The Grand Prix</a></div>
-    <div><h4 data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</h4><a href="professionals.html" data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</a><a href="companies.html" data-en="Companies" data-fr="Entreprises" data-zh="企业">Companies</a></div>
+    <div><h4 data-en="Destinations" data-fr="Destinations" data-zh="目的地">Destinations</h4><a href="paris" data-en="Paris" data-fr="Paris" data-zh="巴黎">Paris</a><a href="saison-ski-2026-2027" data-en="The Alps" data-fr="Les Alpes" data-zh="阿尔卑斯">The Alps</a><a href="riviera" data-en="The Riviera" data-fr="La Riviera" data-zh="蔚蓝海岸">The Riviera</a><a href="ocean-indien" data-en="Indian Ocean" data-fr="Océan Indien" data-zh="印度洋">Indian Ocean</a></div>
+    <div><h4 data-en="Seasons" data-fr="Saisons" data-zh="当季">Seasons</h4><a href="saison-ski-2026-2027" data-en="The ski season" data-fr="La saison de ski" data-zh="滑雪季">The ski season</a><a href="formule-1" data-en="The Grand Prix" data-fr="Le Grand Prix" data-zh="摩纳哥大奖赛">The Grand Prix</a></div>
+    <div><h4 data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</h4><a href="professionals" data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</a><a href="companies" data-en="Companies" data-fr="Entreprises" data-zh="企业">Companies</a></div>
     <div class="joindre"><h4 data-en="Contact" data-fr="Contact" data-zh="联系我们">Contact</h4><p><span>WhatsApp</span><a href="https://wa.me/33613850733">+33 (0)6 13 85 07 33</a></p><p><span data-en="Email" data-fr="E-mail" data-zh="邮箱">Email</span><a href="#" data-u="contact" data-d="unseenconciergerie.com">contact&#64;unseenconciergerie.com</a></p><p><span>Instagram</span><a href="https://instagram.com/unseen.conciergerie">@unseen.conciergerie</a></p><p><span>LinkedIn</span><a href="https://www.linkedin.com/company/unseen-conciergerie">UNSEEN.</a></p></div>
   </div>
   <div class="legal">
     <div><strong>UNSEEN.</strong> <span data-en="Conciergerie de luxe. Sole trader registered in France." data-fr="Conciergerie de luxe. Entreprise individuelle immatriculée en France." data-zh="私人奢华礼宾服务。法国注册个体企业。">Conciergerie de luxe. Sole trader registered in France.</span><br>SIREN 999 356 587 &nbsp; SIRET 999 356 587 00017 &nbsp; APE 96.09Z</div>
-    <div><a href="legal.html" data-en="Legal notice, terms and privacy" data-fr="Mentions légales, conditions et confidentialité" data-zh="法律声明、条款与隐私政策">Legal notice, terms and privacy</a><br>&copy; 2026 UNSEEN. <span data-en="All rights reserved." data-fr="Tous droits réservés." data-zh="版权所有。">All rights reserved.</span></div>
+    <div><a href="legal" data-en="Legal notice, terms and privacy" data-fr="Mentions légales, conditions et confidentialité" data-zh="法律声明、条款与隐私政策">Legal notice, terms and privacy</a><br>&copy; 2026 UNSEEN. <span data-en="All rights reserved." data-fr="Tous droits réservés." data-zh="版权所有。">All rights reserved.</span></div>
   </div>
 </div></footer>
 <a class="wa" href="https://wa.me/33613850733" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.5 0-3-.4-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 1.9s.8 2.2.9 2.4c.1.1 1.6 2.5 4 3.5 1.5.6 2.1.7 2.8.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3z"/></svg></a>
@@ -452,10 +466,11 @@ p.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(
 b.addEventListener('touchend',function(e){e.preventDefault();b.click();},{passive:false});})();
 </script>
 <script>/* Adresses e-mail reconstituées à l'ouverture (protection contre les robots) */document.querySelectorAll('a[data-u]').forEach(function(a){a.href='mailto:'+a.dataset.u+'\u0040'+a.dataset.d+(a.dataset.q||'');});</script>
-<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e276d22355ad4ef6a0ed2be285d84a83"}'></script><!-- End Cloudflare Web Analytics -->
+<!-- Cloudflare Web Analytics --><!-- End Cloudflare Web Analytics -->
 <script>
 // Barre du haut : transparente sur la photo, blanche dès qu'on descend
 (function(){var bar=document.getElementById('bar');function maj(){bar.classList.toggle('solide',window.pageYOffset>40);}
 maj();window.addEventListener('scroll',maj,{passive:true});})();
-</script></body>
+</script><!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e276d22355ad4ef6a0ed2be285d84a83"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
 </html>
