@@ -227,6 +227,71 @@ h2{font-size:18px}
 .langs,.langsw{flex-shrink:0;white-space:nowrap}
 @media(max-width:800px){.entrees{grid-template-columns:1fr}.resume{padding:24px 22px}details.acc .corps{padding-left:0}details.acc>summary{font-size:16px}}
 </style>
+<style id="maquette34">
+/* maquette 34 : mêmes réglages que l'accueil (28/11) */
+body{font-size:15.5px}
+@media(max-width:700px){body{font-size:15px}}
+/* un seul titre par partie, neutre, sans italique ni couleur */
+.sh .eyebrow,section.cta .eyebrow{display:none!important}
+.sh h2 em,h1 em,#contact h2 em{font-style:normal!important;color:inherit!important}
+@media(min-width:901px){div.sh > div > h2{font-size:32px!important}}
+@media(max-width:600px){div.sh > div > h2{font-size:23px!important}}
+/* boutons arrondis comme sur l'accueil */
+.btn{border-radius:40px!important;font-size:14.5px!important;padding:13px 22px!important;letter-spacing:.02em!important;text-transform:none!important}
+.btn-wc{background:#07C160!important;color:#fff!important;border-color:#07C160!important}
+.only-zh{display:none!important}
+html[lang^="zh"] .only-zh{display:inline-flex!important}
+.btn31{display:inline-flex;align-items:center;justify-content:center;padding:13px 22px;border-radius:40px;font-size:14.5px;font-weight:600;border:1px solid transparent;cursor:pointer;font-family:inherit;text-decoration:none}
+.btn31-wc{background:#07C160;color:#fff}.btn31-line{border-color:rgba(0,0,0,.4);background:transparent}
+dialog#wc31{border:0;border-radius:16px;padding:24px;text-align:center}
+dialog#wc31::backdrop{background:rgba(0,0,0,.55)}
+/* paiements, tout petit en bas de page */
+.pay31{display:flex;justify-content:center;flex-wrap:wrap;align-items:center;gap:10px;margin:22px 0 6px;padding-top:16px;border-top:1px solid rgba(255,255,255,.15);opacity:.85}
+.logo31{display:inline-flex;align-items:center;justify-content:center;background:#fff;border-radius:6px;width:56px;height:34px}
+/* liens légaux séparés */
+.leg34{display:inline-flex;flex-wrap:wrap;gap:2px 14px}.leg34 a{white-space:nowrap}.legal>div{min-width:0}
+</style>
+<style id="legal34">
+/* pages légales, maquette 34 : sobres, une colonne de lecture, petits titres */
+header.page{padding:64px 0 18px!important}
+header.page .wrap,main .wrap{max-width:780px}
+header.page .eyebrow{color:var(--texte-doux)!important;font-size:11px!important;letter-spacing:.22em!important}
+header.page h1{font-size:32px!important;font-weight:800;letter-spacing:-.02em}
+@media(max-width:600px){header.page h1{font-size:23px!important}}
+header.page .upd{font-size:12.5px!important}
+.onglets{gap:4px 22px!important;margin-top:26px!important;border-bottom:1px solid rgba(0,0,0,.12);padding-bottom:0}
+.onglets a{border:0!important;background:none!important;color:var(--texte-doux)!important;padding:0 0 10px!important;font-size:11px!important;letter-spacing:.16em!important;margin-bottom:-1px}
+.onglets a.ici{color:#000!important;box-shadow:inset 0 -1.5px 0 #000}
+main{padding-top:10px!important}
+.blk h2{font-size:15px!important;font-weight:700!important;letter-spacing:.01em!important;display:flex;gap:12px;align-items:baseline}
+.blk h2 .k,.acc .k{color:var(--texte-doux)!important;font-weight:500!important;font-size:12px!important}
+.acc>summary{font-size:15px!important;font-weight:600!important;padding:17px 0!important;letter-spacing:0!important}
+.acc>summary::after{font-size:18px!important;font-weight:300!important}
+.acc .corps{padding:0 0 22px 40px!important}
+.acc .corps p,.blk p,dd{font-size:14px!important;line-height:1.7!important}
+dl{display:grid;grid-template-columns:190px minmax(0,1fr);gap:0;margin:18px 0!important}
+dt,dd{border-top:1px solid rgba(0,0,0,.09);padding:11px 0!important;margin:0!important}
+dt{font-size:10.5px!important;letter-spacing:.16em!important}
+@media(max-width:700px){dl{grid-template-columns:1fr}dd{border-top:0;padding-top:0!important}}
+.nom34{font-size:12px;color:var(--texte-doux)}
+</style>
+<style id="maquette35">
+/* le titre, puis son texte EN DESSOUS (comme l'accueil), avec le même espacement partout */
+.sh{display:block!important}
+section .eyebrow{display:none!important}   /* plus de petits numéros « 03 Qui nous sommes », « 08 Contact » */
+.sh .lede{max-width:700px!important;margin:16px 0 0!important}
+/* listes à tirets : le texte aligné sur « Séjour » et « Où dormir », le tiret sorti dans la marge */
+.cat li{padding-left:0!important}
+.cat li:before{left:-17px!important}
+@media(max-width:900px){.cat li:before{left:-12px!important;width:7px!important}}
+/* bande des partenaires : titre seul au-dessus, même taille que les autres titres ; la bande seule entre ses deux lignes */
+.confiance{padding-top:84px!important}
+@media(max-width:900px){.confiance{padding-top:56px!important}}
+.confiance .titre34{margin-bottom:24px!important}
+.confiance .titre34 h2{font-family:'League Spartan',sans-serif!important;font-weight:800!important;letter-spacing:-.02em!important;text-transform:none!important;line-height:1.08!important;padding:0!important;border:0!important;margin:0!important;text-align:left}
+.confiance .bande{display:block!important}
+.confiance .marquee{width:100%!important;max-width:none!important;padding:20px 0!important}
+</style>
 </head>
 <body class="sans-photo">
 
@@ -260,7 +325,7 @@ h2{font-size:18px}
 
       <dl>
         <dt data-en="Publisher" data-fr="Éditeur">Publisher</dt>
-        <dd>UNSEEN. <span data-en="trading name of the sole trader Jay Pandea" data-fr="nom commercial de l'entreprise individuelle Jay Pandea">trading name of the sole trader Jay Pandea</span></dd>
+        <dd>UNSEEN. <span data-en="trading name of the sole trader" data-fr="nom commercial de l'entreprise individuelle">trading name of the sole trader</span> <span class="nom34">Jay Pandea</span></dd>
 
         <dt data-en="Legal form" data-fr="Forme juridique">Legal form</dt>
         <dd data-en="Sole trader (entrepreneur individuel), micro-entreprise regime" data-fr="Entrepreneur individuel (EI), régime de la micro-entreprise">Sole trader (entrepreneur individuel), micro-entreprise regime</dd>
@@ -278,7 +343,7 @@ h2{font-size:18px}
         <dd data-en="Able to receive electronic invoices through an approved platform, as required since 1 September 2026. Receiving details on request at legal&#64;unseenconciergerie.com" data-fr="En capacité de recevoir des factures électroniques via une plateforme agréée, conformément à l'obligation applicable depuis le 1er septembre 2026. Coordonnées de réception sur demande à legal&#64;unseenconciergerie.com">Able to receive electronic invoices through an approved platform, as required since 1 September 2026. Receiving details on request at legal@unseenconciergerie.com</dd>
 
         <dt data-en="Publication director" data-fr="Directeur de la publication">Publication director</dt>
-        <dd>Jay Pandea</dd>
+        <dd><span class="nom34">Jay Pandea</span></dd>
 
         <dt data-en="Contact" data-fr="Contact">Contact</dt>
         <dd><a href="#" data-u="contact" data-d="unseenconciergerie.com">contact&#64;unseenconciergerie.com</a> · <span class="num">+33 (0)6 13 85 07 33</span></dd>
@@ -301,9 +366,14 @@ h2{font-size:18px}
   </div>
   <div class="legal">
     <div><strong>UNSEEN.</strong> <span data-en="Conciergerie de luxe. Sole trader registered in France." data-fr="Conciergerie de luxe. Entreprise individuelle immatriculée en France." data-zh="私人奢华礼宾服务。法国注册个体企业。">Conciergerie de luxe. Sole trader registered in France.</span><br>SIREN 999 356 587 &nbsp; SIRET 999 356 587 00017 &nbsp; APE 96.09Z</div>
-    <div><a href="legal" data-en="Legal notice, terms and privacy" data-fr="Mentions légales, conditions et confidentialité" data-zh="法律声明、条款与隐私政策">Legal notice, terms and privacy</a><br>&copy; 2026 UNSEEN. <span data-en="All rights reserved." data-fr="Tous droits réservés." data-zh="版权所有。">All rights reserved.</span></div>
+    <div><span class="leg34"><a href="mentions-legales" data-en="Legal notice" data-fr="Mentions légales" data-zh="法律声明">Legal notice</a><a href="conditions" data-en="Terms of service" data-fr="Conditions de service" data-zh="服务条款">Terms of service</a><a href="confidentialite" data-en="Privacy and data" data-fr="Confidentialité et données" data-zh="隐私与数据">Privacy and data</a></span><br>&copy; 2026 UNSEEN. <span data-en="All rights reserved." data-fr="Tous droits réservés." data-zh="版权所有。">All rights reserved.</span></div>
   </div>
-</div></footer>
+</div><div class="wrap"><div class="pay31" role="group" aria-label="Accepted payments">
+<span class="logo31" title="Visa"><svg viewBox="0 0 64 22" width="40" height="14"><text x="0" y="18" font-family="Arial Black,Arial" font-weight="900" font-style="italic" font-size="21" fill="#1A1F71">VISA</text></svg></span>
+<span class="logo31" title="Mastercard"><svg viewBox="0 0 34 21" width="30" height="19"><circle cx="11" cy="10.5" r="10" fill="#EB001B"/><circle cx="23" cy="10.5" r="10" fill="#F79E1B" fill-opacity=".9"/></svg></span>
+<span class="logo31" title="Contactless"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#222" stroke-width="2" stroke-linecap="round"><path d="M7.5 8.5a5 5 0 0 1 0 7"/><path d="M11 6a9 9 0 0 1 0 12"/><path d="M14.5 3.5a13 13 0 0 1 0 17"/></svg></span>
+<span class="logo31" title="Bank transfer"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="#222" stroke-width="1.8" stroke-linejoin="round"><path d="M3 9.5 12 4l9 5.5"/><path d="M5 10v7M9.5 10v7M14.5 10v7M19 10v7"/><path d="M3 20h18"/></svg></span>
+</div></div></footer>
 
 <script>
 (function(){
@@ -348,5 +418,16 @@ h2{font-size:18px}
 (function(){var bar=document.getElementById('bar');function maj(){bar.classList.toggle('solide',window.pageYOffset>40);}
 maj();window.addEventListener('scroll',maj,{passive:true});})();
 </script><!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "e276d22355ad4ef6a0ed2be285d84a83"}'></script><!-- End Cloudflare Web Analytics -->
+<script>
+/* maquette 34 : WhatsApp avec un message déjà écrit (langue de la page), fenêtre WeChat en chinois */
+(function(){
+ var MSG={en:"Hello UNSEEN., I would like help with a trip.",fr:"Bonjour UNSEEN., j’aimerais de l’aide pour un voyage.",zh:"您好 UNSEEN.，我想咨询出行安排。"};
+ function wa(){var l=(document.documentElement.lang||"en").slice(0,2);var m=MSG[l]||MSG.en;
+  document.querySelectorAll('a[href^="https://wa.me/33613850733"]').forEach(function(a){a.href="https://wa.me/33613850733?text="+encodeURIComponent(m);});}
+ new MutationObserver(wa).observe(document.documentElement,{attributes:true,attributeFilter:["lang"]}); wa();
+ document.querySelectorAll("[data-wechat]").forEach(function(b){b.addEventListener("click",function(){var d=document.getElementById("wc31");if(d&&d.showModal)d.showModal();});});
+ var c=document.getElementById("cp31"); if(c)c.addEventListener("click",function(){try{navigator.clipboard.writeText("unseen-conciergerie");c.textContent="已复制";}catch(e){}});
+})();
+</script>
 </body>
 </html>
