@@ -20,7 +20,7 @@
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://unseenconciergerie.com/mentions-legales">
 <!-- langues-seo --><link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/mentions-legales"><link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/mentions-legales"><link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/mentions-legales"><meta property="og:locale" content="en_US"><!-- /langues-seo -->
-<link rel="stylesheet" href="fonts.css">
+<link rel="stylesheet" href="/fonts.css">
 <style>
 :root{
   --accent:#4F7C97;
@@ -93,8 +93,8 @@ footer .num{color:#D2D2D2}
 .panel a.pro{font-family:'DM Sans',sans-serif;font-weight:600;font-size:17px;border-bottom:0;padding:6px 0 0}
 .panel a.pro:after{content:" \2192"}
 </style>
-<link rel="stylesheet" href="season.css">
-<link rel="stylesheet" href="anim.css">
+<link rel="stylesheet" href="/season.css">
+<link rel="stylesheet" href="/anim.css">
 <style>
 /* barre du haut et pied de page de la version C, sans toucher à la mise en page de la page */
 :root{--barre:74px}
@@ -430,6 +430,6 @@ maj();window.addEventListener('scroll',maj,{passive:true});})();
  var c=document.getElementById("cp31"); if(c)c.addEventListener("click",function(){try{navigator.clipboard.writeText("unseen-conciergerie");c.textContent="已复制";}catch(e){}});
 })();
 </script>
-<!-- langues-seo --><script>/* Langues : une adresse par langue (/fr/, /zh/), le bouton mène à la même page dans l'autre langue */(function(){var DISPO=['en','fr'];document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('button[data-l],#btn-en,#btn-fr,#btn-zh');if(!b)return;var l=b.getAttribute('data-l')||b.id.replace('btn-','');if(DISPO.indexOf(l)<0)return;var p=location.pathname.replace(/^\/(fr|zh)(\/|$)/,'/').replace(/\.html$/,'').replace(/\/index$/,'/');var cible=(l==='en'?'':'/'+l)+p;try{localStorage.setItem('unseen-lang',l);}catch(x){}if(cible===location.pathname)return;e.preventDefault();e.stopImmediatePropagation();location.href=cible+location.hash;},true);})();</script><!-- /langues-seo -->
+<!-- langues-seo --><script>/* Langues : le texte change sur place (programme de la page) ; l'adresse et les liens suivent la langue choisie */(function(){var DISPO=['en','fr'],LEG=['legal','mentions-legales','conditions','confidentialite'];function pre(l,c){var pg=c.replace(/^\//,'').split('#')[0].split('?')[0];if(l==='zh'&&LEG.indexOf(pg)>-1)return c;return (l==='en'?'':'/'+l)+c;}function base(h){return h.replace(/^\/(fr|zh)(?=\/|$)/,'')||'/';}document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('button[data-l],#btn-en,#btn-fr,#btn-zh');if(!b)return;var l=b.getAttribute('data-l')||b.id.replace('btn-','');if(DISPO.indexOf(l)<0)return;var c=base(location.pathname).replace(/\.html$/,'').replace(/\/index$/,'/');try{history.replaceState(history.state,'',pre(l,c)+location.search+location.hash);}catch(x){}setTimeout(function(){document.querySelectorAll('a[href]').forEach(function(a){var h=a.getAttribute('href');if(/^(https?:|mailto:|tel:|#|javascript:|data:)/.test(h)||/^\/?(img|fonts)\//.test(h)||/\.[a-z0-9]{2,4}$/i.test(h.split('#')[0].split('?')[0]))return;a.setAttribute('href',pre(l,h.charAt(0)==='/'?base(h):'/'+h));});},0);},true);})();</script><!-- /langues-seo -->
 </body>
 </html>
