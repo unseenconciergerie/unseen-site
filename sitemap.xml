@@ -1,93 +1,323 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://unseenconciergerie.com/</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/"/>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://unseenconciergerie.com/professionals</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://unseenconciergerie.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/"/>
+    <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://unseenconciergerie.com/companies</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://unseenconciergerie.com/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/"/>
+    <priority>1.0</priority>
   </url>
   <url>
     <loc>https://unseenconciergerie.com/paris</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/paris"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/paris"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/paris"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/paris"/>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://unseenconciergerie.com/riviera</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://unseenconciergerie.com/fr/paris</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/paris"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/paris"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/paris"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/paris"/>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://unseenconciergerie.com/ocean-indien</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://unseenconciergerie.com/zh/paris</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/paris"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/paris"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/paris"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/paris"/>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://unseenconciergerie.com/saison-ski-2026-2027</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/saison-ski-2026-2027"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/saison-ski-2026-2027"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/saison-ski-2026-2027"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/saison-ski-2026-2027"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/fr/saison-ski-2026-2027</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/saison-ski-2026-2027"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/saison-ski-2026-2027"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/saison-ski-2026-2027"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/saison-ski-2026-2027"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/zh/saison-ski-2026-2027</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/saison-ski-2026-2027"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/saison-ski-2026-2027"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/saison-ski-2026-2027"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/saison-ski-2026-2027"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/riviera</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/riviera"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/riviera"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/riviera"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/riviera"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/fr/riviera</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/riviera"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/riviera"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/riviera"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/riviera"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/zh/riviera</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/riviera"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/riviera"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/riviera"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/riviera"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/ocean-indien</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/ocean-indien"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/ocean-indien"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/ocean-indien"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/ocean-indien"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/fr/ocean-indien</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/ocean-indien"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/ocean-indien"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/ocean-indien"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/ocean-indien"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/zh/ocean-indien</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/ocean-indien"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/ocean-indien"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/ocean-indien"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/ocean-indien"/>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://unseenconciergerie.com/formule-1</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/formule-1"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/formule-1"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/formule-1"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/formule-1"/>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://unseenconciergerie.com/noel-nouvel-an</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://unseenconciergerie.com/fr/formule-1</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/formule-1"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/formule-1"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/formule-1"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/formule-1"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/zh/formule-1</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/formule-1"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/formule-1"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/formule-1"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/formule-1"/>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://unseenconciergerie.com/fashion-week</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/fashion-week"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/fashion-week"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/fashion-week"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/fashion-week"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/fr/fashion-week</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/fashion-week"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/fashion-week"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/fashion-week"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/fashion-week"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/zh/fashion-week</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/fashion-week"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/fashion-week"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/fashion-week"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/fashion-week"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/noel-nouvel-an</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/noel-nouvel-an"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/noel-nouvel-an"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/noel-nouvel-an"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/noel-nouvel-an"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/fr/noel-nouvel-an</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/noel-nouvel-an"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/noel-nouvel-an"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/noel-nouvel-an"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/noel-nouvel-an"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/zh/noel-nouvel-an</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/noel-nouvel-an"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/noel-nouvel-an"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/noel-nouvel-an"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/noel-nouvel-an"/>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://unseenconciergerie.com/agenda</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/agenda"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/agenda"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/agenda"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/agenda"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/fr/agenda</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/agenda"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/agenda"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/agenda"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/agenda"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/zh/agenda</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/agenda"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/agenda"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/agenda"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/agenda"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/companies</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/companies"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/companies"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/companies"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/companies"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/fr/companies</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/companies"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/companies"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/companies"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/companies"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/zh/companies</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/companies"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/companies"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/companies"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/companies"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/professionals</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/professionals"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/professionals"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/professionals"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/professionals"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/fr/professionals</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/professionals"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/professionals"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/professionals"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/professionals"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/zh/professionals</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/professionals"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/professionals"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/professionals"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/professionals"/>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://unseenconciergerie.com/legal</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/legal"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/legal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/legal"/>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/fr/legal</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/legal"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/legal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/legal"/>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://unseenconciergerie.com/mentions-legales</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/mentions-legales"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/mentions-legales"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/mentions-legales"/>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/fr/mentions-legales</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/mentions-legales"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/mentions-legales"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/mentions-legales"/>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://unseenconciergerie.com/conditions</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/conditions"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/conditions"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/conditions"/>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/fr/conditions</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/conditions"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/conditions"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/conditions"/>
+    <priority>0.5</priority>
   </url>
   <url>
     <loc>https://unseenconciergerie.com/confidentialite</loc>
-    <lastmod>2026-11-26</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/confidentialite"/>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/fr/confidentialite</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/confidentialite"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/confidentialite"/>
+    <priority>0.5</priority>
   </url>
 </urlset>

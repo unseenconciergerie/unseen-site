@@ -20,6 +20,7 @@
 <link rel="icon" href="/favicon-48.png" sizes="48x48" type="image/png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="canonical" href="https://unseenconciergerie.com/">
+<!-- langues-seo --><link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/"><link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/"><link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/"><link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/"><meta property="og:locale" content="en_US"><!-- /langues-seo -->
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "@id": "https://unseenconciergerie.com/#organisation", "name": "UNSEEN.", "alternateName": "UNSEEN Conciergerie", "url": "https://unseenconciergerie.com/", "logo": "https://unseenconciergerie.com/icon-512.png", "image": "https://unseenconciergerie.com/img/og-index.jpg", "description": "Private luxury concierge in Paris. Palace hotels, starred dining, exclusive events, private transport, personal shopping. Paris, Europe, Indian Ocean.", "telephone": "+33613850733", "email": "contact\u0040unseenconciergerie.com", "address": {"@type": "PostalAddress", "postalCode": "77100", "addressLocality": "Meaux", "addressCountry": "FR"}, "areaServed": ["Paris", "French Alps", "French Riviera", "Monaco", "Mauritius", "Europe"], "knowsLanguage": ["en", "fr", "zh"], "sameAs": ["https://instagram.com/unseen.conciergerie", "https://www.linkedin.com/company/unseen-conciergerie"]}</script>
 <link rel="stylesheet" href="fonts.css">
 <style>
@@ -665,7 +666,7 @@ dialog#wc31::backdrop{background:rgba(0,0,0,.55)}
 document.documentElement.classList.add('js');
 // Langues : même mémoire que le site (« unseen-lang »)
 (function(){
-  var TITRES={en:'Private Luxury Concierge in Paris and Europe | UNSEEN.',fr:'Conciergerie privée de luxe à Paris et en Europe | UNSEEN.',zh:'UNSEEN. — 私人尊享礼宾服务'};
+  var TITRES={en:'Private Luxury Concierge in Paris and Europe | UNSEEN.',fr:'Conciergerie privée de luxe à Paris et en Europe | UNSEEN.',zh:'巴黎私人奢华礼宾服务 | 巴黎、欧洲、印度洋 | UNSEEN.'};
   function langue(l){
     document.querySelectorAll('[data-en]').forEach(function(n){var v=n.getAttribute('data-'+l);if(v!==null)n.innerHTML=v;});
     document.querySelectorAll('[data-alt-en]').forEach(function(n){var v=n.getAttribute('data-alt-'+l);if(v!==null)n.setAttribute('alt',v);});
@@ -950,5 +951,6 @@ lis.forEach(function(li){li.addEventListener('mouseenter',function(){va(li);});l
  c.querySelector(".car32-next").addEventListener("click",function(){tr.scrollBy({left:pas(),behavior:"smooth"});});
 });})();
 </script>
+<!-- langues-seo --><script>/* Langues : une adresse par langue (/fr/, /zh/), le bouton mène à la même page dans l'autre langue */(function(){var DISPO=['en','fr','zh'];document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('button[data-l],#btn-en,#btn-fr,#btn-zh');if(!b)return;var l=b.getAttribute('data-l')||b.id.replace('btn-','');if(DISPO.indexOf(l)<0)return;var p=location.pathname.replace(/^\/(fr|zh)(\/|$)/,'/').replace(/\.html$/,'').replace(/\/index$/,'/');var cible=(l==='en'?'':'/'+l)+p;try{localStorage.setItem('unseen-lang',l);}catch(x){}if(cible===location.pathname)return;e.preventDefault();e.stopImmediatePropagation();location.href=cible+location.hash;},true);})();</script><!-- /langues-seo -->
 </body>
 </html>

@@ -19,6 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://unseenconciergerie.com/legal">
+<!-- langues-seo --><link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/legal"><link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/legal"><link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/legal"><meta property="og:locale" content="en_US"><!-- /langues-seo -->
 <link rel="stylesheet" href="fonts.css">
 <style>
 :root{
@@ -422,5 +423,6 @@ maj();window.addEventListener('scroll',maj,{passive:true});})();
  var c=document.getElementById("cp31"); if(c)c.addEventListener("click",function(){try{navigator.clipboard.writeText("unseen-conciergerie");c.textContent="已复制";}catch(e){}});
 })();
 </script>
+<!-- langues-seo --><script>/* Langues : une adresse par langue (/fr/, /zh/), le bouton mène à la même page dans l'autre langue */(function(){var DISPO=['en','fr'];document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('button[data-l],#btn-en,#btn-fr,#btn-zh');if(!b)return;var l=b.getAttribute('data-l')||b.id.replace('btn-','');if(DISPO.indexOf(l)<0)return;var p=location.pathname.replace(/^\/(fr|zh)(\/|$)/,'/').replace(/\.html$/,'').replace(/\/index$/,'/');var cible=(l==='en'?'':'/'+l)+p;try{localStorage.setItem('unseen-lang',l);}catch(x){}if(cible===location.pathname)return;e.preventDefault();e.stopImmediatePropagation();location.href=cible+location.hash;},true);})();</script><!-- /langues-seo -->
 </body>
 </html>

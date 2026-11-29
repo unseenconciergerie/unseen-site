@@ -19,6 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="description" content="Christmas and New Year in Paris with UNSEEN.: palace suites for the holidays, the tables of the 24th and the 31st, Christmas shopping by appointment, then the Alps.">
 <link rel="canonical" href="https://unseenconciergerie.com/noel-nouvel-an">
+<!-- langues-seo --><link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/noel-nouvel-an"><link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/noel-nouvel-an"><link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/noel-nouvel-an"><link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/noel-nouvel-an"><meta property="og:locale" content="en_US"><!-- /langues-seo -->
 <link rel="stylesheet" href="fonts.css">
 <style>
 /* Maquette de la page Professionals : charte V1.4 (noir, blanc, sable rosé, anthracite, accent de saison) */
@@ -691,7 +692,7 @@ section .eyebrow{display:none!important}   /* plus de petits numéros « 03 Qui 
 <script>
 // Langues : même mémoire que la page d'accueil (localStorage « unseen-lang »)
 (function(){
-  var TITRES={en:'Christmas and New Year in Paris | UNSEEN.',fr:'Noël et Nouvel An à Paris | UNSEEN.',zh:'UNSEEN.'};
+  var TITRES={en:'Christmas and New Year in Paris | UNSEEN.',fr:'Noël et Nouvel An à Paris | UNSEEN.',zh:'巴黎圣诞与新年 | UNSEEN.'};
   function setLang(l){
     document.querySelectorAll('[data-en]').forEach(function(n){var v=n.getAttribute('data-'+l);if(v!==null)n.innerHTML=v;});
     document.querySelectorAll('[data-alt-en]').forEach(function(n){var v=n.getAttribute('data-alt-'+l);if(v!==null)n.setAttribute('alt',v);});
@@ -793,5 +794,6 @@ maj();window.addEventListener('scroll',maj,{passive:true});})();
  var c=document.getElementById("cp31"); if(c)c.addEventListener("click",function(){try{navigator.clipboard.writeText("unseen-conciergerie");c.textContent="已复制";}catch(e){}});
 })();
 </script>
+<!-- langues-seo --><script>/* Langues : une adresse par langue (/fr/, /zh/), le bouton mène à la même page dans l'autre langue */(function(){var DISPO=['en','fr','zh'];document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('button[data-l],#btn-en,#btn-fr,#btn-zh');if(!b)return;var l=b.getAttribute('data-l')||b.id.replace('btn-','');if(DISPO.indexOf(l)<0)return;var p=location.pathname.replace(/^\/(fr|zh)(\/|$)/,'/').replace(/\.html$/,'').replace(/\/index$/,'/');var cible=(l==='en'?'':'/'+l)+p;try{localStorage.setItem('unseen-lang',l);}catch(x){}if(cible===location.pathname)return;e.preventDefault();e.stopImmediatePropagation();location.href=cible+location.hash;},true);})();</script><!-- /langues-seo -->
 </body>
 </html>

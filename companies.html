@@ -19,6 +19,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <meta name="description" content="UNSEEN. hosts your company's guests in Paris: client dinners, visiting executives, small groups, seminars and retreats, arranged through one point of contact.">
 <link rel="canonical" href="https://unseenconciergerie.com/companies">
+<!-- langues-seo --><link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/companies"><link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/companies"><link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/companies"><link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/companies"><meta property="og:locale" content="en_US"><!-- /langues-seo -->
 <link rel="stylesheet" href="fonts.css">
 <style>
 /* Maquette de la page Professionals : charte V1.4 (noir, blanc, sable rosé, anthracite, accent de saison) */
@@ -702,7 +703,7 @@ section .eyebrow{display:none!important}   /* plus de petits numéros « 03 Qui 
 <script>
 // Langues : même mémoire que la page d'accueil (localStorage « unseen-lang »)
 (function(){
-  var TITRES={"en": "Corporate Concierge in Paris: Client Dinners, Offsites | UNSEEN.", "fr": "Conciergerie d'entreprise à Paris : dîners clients, séminaires | UNSEEN.", "zh": "UNSEEN. — 巴黎企业接待服务"};
+  var TITRES={"en": "Corporate Concierge in Paris: Client Dinners, Offsites | UNSEEN.", "fr": "Conciergerie d'entreprise à Paris : dîners clients, séminaires | UNSEEN.", "zh": "巴黎企业礼宾：客户晚宴、高管接待、团建 | UNSEEN."};
   function setLang(l){
     document.querySelectorAll('[data-en]').forEach(function(n){var v=n.getAttribute('data-'+l);if(v!==null)n.innerHTML=v;});
     document.querySelectorAll('[data-alt-en]').forEach(function(n){var v=n.getAttribute('data-alt-'+l);if(v!==null)n.setAttribute('alt',v);});
@@ -804,5 +805,6 @@ maj();window.addEventListener('scroll',maj,{passive:true});})();
  var c=document.getElementById("cp31"); if(c)c.addEventListener("click",function(){try{navigator.clipboard.writeText("unseen-conciergerie");c.textContent="已复制";}catch(e){}});
 })();
 </script>
+<!-- langues-seo --><script>/* Langues : une adresse par langue (/fr/, /zh/), le bouton mène à la même page dans l'autre langue */(function(){var DISPO=['en','fr','zh'];document.addEventListener('click',function(e){var b=e.target.closest&&e.target.closest('button[data-l],#btn-en,#btn-fr,#btn-zh');if(!b)return;var l=b.getAttribute('data-l')||b.id.replace('btn-','');if(DISPO.indexOf(l)<0)return;var p=location.pathname.replace(/^\/(fr|zh)(\/|$)/,'/').replace(/\.html$/,'').replace(/\/index$/,'/');var cible=(l==='en'?'':'/'+l)+p;try{localStorage.setItem('unseen-lang',l);}catch(x){}if(cible===location.pathname)return;e.preventDefault();e.stopImmediatePropagation();location.href=cible+location.hash;},true);})();</script><!-- /langues-seo -->
 </body>
 </html>
