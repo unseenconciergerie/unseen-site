@@ -305,6 +305,40 @@ section .eyebrow{display:none!important}   /* plus de petits numéros « 03 Qui 
 .entrees{gap:14px!important;margin:0 0 34px!important}
 .entrees a{padding:22px 22px 24px!important}
 </style>
+
+<style id="moins-ia">
+/* Maquette 39 (02/12) : tout s'affiche tout de suite, rien n'apparaît en faisant défiler */
+.rv,.reveal,.js .rv,.js-anim .reveal,
+.js-anim .cards .card,.js-anim .dests .dest,.js-anim .srow .sitem,
+.js-anim .mosaic figure,.js-anim .timeline .tl-step,
+.js-anim .mapstage .leaflet-interactive{opacity:1!important;transform:none!important;transition:none!important}
+.js-anim .is-in .ph img,.js-anim .is-in .sph img,.js-anim .is-in figure img,
+.js-anim .is-in .rule-accent,.js-anim .is-in .wl{animation:none!important}
+
+/* Surtitres gardés, mais écrits normalement (plus de majuscules espacées) */
+.h31-eye,.g34>span,.fiche .t,.ci .lbl,.ci span,.tag,.t,.k2,.sous,.prog .k,.gt,figcaption span,dt,h3 small,.sitem .tag,.hero-desc{
+  text-transform:none!important;letter-spacing:.01em!important}
+.h31-eye{font-size:16px!important}
+
+/* Les listes étaient des grilles « numéro | étiquette | titre » : sans numéro, on retire ces colonnes */
+.svc-liste li{grid-template-columns:minmax(0,1fr)!important}
+.dl-liste li{grid-template-columns:110px minmax(0,1fr)!important}
+.etapes li{grid-template-columns:minmax(0,1fr)!important}
+.ce-que li{grid-template-columns:minmax(0,1fr)!important}
+.prog li{grid-template-columns:minmax(0,1fr)!important}
+
+/* Numéros 01, 02… fabriqués par le style (étapes « Une demande… », exemple de programme) */
+.steps li:before,.prog li:before{content:none!important;display:none!important}
+.steps li{grid-template-columns:minmax(0,1fr)!important}
+
+/* Cartes : plus de fine ligne de couleur en haut (décision de Jay, 02/12 19h15) */
+.svc div,.cat,.cat.large,.pts li,.prog,.prog ol li,.instant,.agenda li{border-top:0!important}
+.liste a{border-top:1px solid var(--trait)!important}
+
+/* Onglets de la page Professionnels : plus de barre de couleur à gauche */
+.idx .tabs button{border-left:0!important;padding-left:0!important}
+.idx .tabs button.on{color:#fff!important;font-weight:600!important}
+</style>
 </head>
 <body class="sans-photo">
 
@@ -344,9 +378,9 @@ section .eyebrow{display:none!important}   /* plus de petits numéros « 03 Qui 
   </ul>
 </div>
 <div class="entrees">
-  <a href="mentions-legales"><span class="n">01</span><h3 data-en="Legal notice" data-fr="Mentions légales">Mentions légales</h3><p data-en="Who publishes this site: publisher, registration number, host, contact." data-fr="Qui édite ce site : éditeur, immatriculation, hébergeur, contact.">Qui édite ce site : éditeur, immatriculation, hébergeur, contact.</p><span class="go" data-en="Read" data-fr="Lire">Lire</span></a>
-  <a href="conditions"><span class="n">02</span><h3 data-en="Terms of service" data-fr="Conditions de service">Conditions de service</h3><p data-en="Prices and quotes, payment, cancellation, liability, consumer rights and mediation." data-fr="Prix et devis, paiement, annulation, responsabilité, droits du consommateur et médiation.">Prix et devis, paiement, annulation, responsabilité, droits du consommateur et médiation.</p><span class="go" data-en="Read" data-fr="Lire">Lire</span></a>
-  <a href="confidentialite"><span class="n">03</span><h3 data-en="Privacy and data" data-fr="Confidentialité et données">Confidentialité et données</h3><p data-en="What we collect, why, who receives it, how long we keep it, and your rights." data-fr="Ce que nous collectons, pourquoi, qui le reçoit, combien de temps, et vos droits.">Ce que nous collectons, pourquoi, qui le reçoit, combien de temps, et vos droits.</p><span class="go" data-en="Read" data-fr="Lire">Lire</span></a>
+  <a href="mentions-legales"><h3 data-en="Legal notice" data-fr="Mentions légales">Mentions légales</h3><p data-en="Who publishes this site: publisher, registration number, host, contact." data-fr="Qui édite ce site : éditeur, immatriculation, hébergeur, contact.">Qui édite ce site : éditeur, immatriculation, hébergeur, contact.</p><span class="go" data-en="Read" data-fr="Lire">Lire</span></a>
+  <a href="conditions"><h3 data-en="Terms of service" data-fr="Conditions de service">Conditions de service</h3><p data-en="Prices and quotes, payment, cancellation, liability, consumer rights and mediation." data-fr="Prix et devis, paiement, annulation, responsabilité, droits du consommateur et médiation.">Prix et devis, paiement, annulation, responsabilité, droits du consommateur et médiation.</p><span class="go" data-en="Read" data-fr="Lire">Lire</span></a>
+  <a href="confidentialite"><h3 data-en="Privacy and data" data-fr="Confidentialité et données">Confidentialité et données</h3><p data-en="What we collect, why, who receives it, how long we keep it, and your rights." data-fr="Ce que nous collectons, pourquoi, qui le reçoit, combien de temps, et vos droits.">Ce que nous collectons, pourquoi, qui le reçoit, combien de temps, et vos droits.</p><span class="go" data-en="Read" data-fr="Lire">Lire</span></a>
 </div>
 <p class="small" data-en="The English version is provided for convenience. In the event of any discrepancy, the French version prevails." data-fr="La version anglaise est fournie à titre indicatif. En cas de divergence, la version française prévaut.">La version anglaise est fournie à titre indicatif. En cas de divergence, la version française prévaut.</p>
   </div>

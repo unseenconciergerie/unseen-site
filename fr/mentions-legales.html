@@ -294,6 +294,40 @@ section .eyebrow{display:none!important}   /* plus de petits numéros « 03 Qui 
 .confiance .bande{display:block!important}
 .confiance .marquee{width:100%!important;max-width:none!important;padding:20px 0!important}
 </style>
+
+<style id="moins-ia">
+/* Maquette 39 (02/12) : tout s'affiche tout de suite, rien n'apparaît en faisant défiler */
+.rv,.reveal,.js .rv,.js-anim .reveal,
+.js-anim .cards .card,.js-anim .dests .dest,.js-anim .srow .sitem,
+.js-anim .mosaic figure,.js-anim .timeline .tl-step,
+.js-anim .mapstage .leaflet-interactive{opacity:1!important;transform:none!important;transition:none!important}
+.js-anim .is-in .ph img,.js-anim .is-in .sph img,.js-anim .is-in figure img,
+.js-anim .is-in .rule-accent,.js-anim .is-in .wl{animation:none!important}
+
+/* Surtitres gardés, mais écrits normalement (plus de majuscules espacées) */
+.h31-eye,.g34>span,.fiche .t,.ci .lbl,.ci span,.tag,.t,.k2,.sous,.prog .k,.gt,figcaption span,dt,h3 small,.sitem .tag,.hero-desc{
+  text-transform:none!important;letter-spacing:.01em!important}
+.h31-eye{font-size:16px!important}
+
+/* Les listes étaient des grilles « numéro | étiquette | titre » : sans numéro, on retire ces colonnes */
+.svc-liste li{grid-template-columns:minmax(0,1fr)!important}
+.dl-liste li{grid-template-columns:110px minmax(0,1fr)!important}
+.etapes li{grid-template-columns:minmax(0,1fr)!important}
+.ce-que li{grid-template-columns:minmax(0,1fr)!important}
+.prog li{grid-template-columns:minmax(0,1fr)!important}
+
+/* Numéros 01, 02… fabriqués par le style (étapes « Une demande… », exemple de programme) */
+.steps li:before,.prog li:before{content:none!important;display:none!important}
+.steps li{grid-template-columns:minmax(0,1fr)!important}
+
+/* Cartes : plus de fine ligne de couleur en haut (décision de Jay, 02/12 19h15) */
+.svc div,.cat,.cat.large,.pts li,.prog,.prog ol li,.instant,.agenda li{border-top:0!important}
+.liste a{border-top:1px solid var(--trait)!important}
+
+/* Onglets de la page Professionnels : plus de barre de couleur à gauche */
+.idx .tabs button{border-left:0!important;padding-left:0!important}
+.idx .tabs button.on{color:#fff!important;font-weight:600!important}
+</style>
 </head>
 <body class="sans-photo">
 
@@ -322,7 +356,7 @@ section .eyebrow{display:none!important}   /* plus de petits numéros « 03 Qui 
 <main>
   <div class="wrap">
 <section class="blk" style="border-top:0">
-      <h2><span class="k">01</span><span data-en="Legal notice" data-fr="Mentions légales">Mentions légales</span></h2>
+      <h2><span data-en="Legal notice" data-fr="Mentions légales">Mentions légales</span></h2>
       <p class="small" data-en="Published under article 1-1 of French Law no. 2004-575 of 21 June 2004 (LCEN)." data-fr="Publiées en application de l'article 1-1 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique.">Publiées en application de l'article 1-1 de la loi n° 2004-575 du 21 juin 2004 pour la confiance dans l'économie numérique.</p>
 
       <dl>
@@ -336,7 +370,7 @@ section .eyebrow{display:none!important}   /* plus de petits numéros « 03 Qui 
         <dd>8 rue du Docteur Graverry, 77100 Meaux, France</dd>
 
         <dt data-en="Identification" data-fr="Identification">Identification</dt>
-        <dd>SIREN <span class="num">999 356 587</span> · SIRET <span class="num">999 356 587 00017</span> · APE <span class="num">96.09Z</span> · <span data-en="Registered with the French National Business Register (RNE)" data-fr="Immatriculé au Registre national des entreprises (RNE)">Immatriculé au Registre national des entreprises (RNE)</span></dd>
+        <dd>SIREN <span class="num">999 356 587</span> SIRET <span class="num">999 356 587 00017</span> APE <span class="num">96.09Z</span> <span data-en="Registered with the French National Business Register (RNE)" data-fr="Immatriculé au Registre national des entreprises (RNE)">Immatriculé au Registre national des entreprises (RNE)</span></dd>
 
         <dt data-en="VAT" data-fr="TVA">TVA</dt>
         <dd data-en="VAT not applicable, article 293 B of the French General Tax Code (CGI)" data-fr="TVA non applicable, article 293 B du CGI">TVA non applicable, article 293 B du CGI</dd>
@@ -348,10 +382,10 @@ section .eyebrow{display:none!important}   /* plus de petits numéros « 03 Qui 
         <dd><span class="nom34">Jay Pandea</span></dd>
 
         <dt data-en="Contact" data-fr="Contact">Contact</dt>
-        <dd><a href="#" data-u="contact" data-d="unseenconciergerie.com">contact&#64;unseenconciergerie.com</a> · <span class="num">+33 (0)6 13 85 07 33</span></dd>
+        <dd><a href="#" data-u="contact" data-d="unseenconciergerie.com">contact&#64;unseenconciergerie.com</a> <span class="num">+33 (0)6 13 85 07 33</span></dd>
 
         <dt data-en="Host" data-fr="Hébergeur">Hébergeur</dt>
-        <dd>GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr Street, San Francisco, CA 94107, <span data-en="United States" data-fr="États-Unis">États-Unis</span> · github.com</dd>
+        <dd>GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr Street, San Francisco, CA 94107, <span data-en="United States" data-fr="États-Unis">États-Unis</span> github.com</dd>
       </dl>
 
       <p class="small" data-en="The content of this site, its texts, its structure and its visual identity, is the property of UNSEEN. and may not be reproduced without prior written consent." data-fr="Le contenu de ce site, ses textes, sa structure et son identité visuelle, est la propriété d'UNSEEN. et ne peut être reproduit sans accord écrit préalable.">Le contenu de ce site, ses textes, sa structure et son identité visuelle, est la propriété d'UNSEEN. et ne peut être reproduit sans accord écrit préalable.</p>

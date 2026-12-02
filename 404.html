@@ -82,6 +82,40 @@ footer b{color:var(--blanc);font-family:'League Spartan',sans-serif;font-weight:
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 <link rel="stylesheet" href="/season.css">
+
+<style id="moins-ia">
+/* Maquette 39 (02/12) : tout s'affiche tout de suite, rien n'apparaît en faisant défiler */
+.rv,.reveal,.js .rv,.js-anim .reveal,
+.js-anim .cards .card,.js-anim .dests .dest,.js-anim .srow .sitem,
+.js-anim .mosaic figure,.js-anim .timeline .tl-step,
+.js-anim .mapstage .leaflet-interactive{opacity:1!important;transform:none!important;transition:none!important}
+.js-anim .is-in .ph img,.js-anim .is-in .sph img,.js-anim .is-in figure img,
+.js-anim .is-in .rule-accent,.js-anim .is-in .wl{animation:none!important}
+
+/* Surtitres gardés, mais écrits normalement (plus de majuscules espacées) */
+.h31-eye,.g34>span,.fiche .t,.ci .lbl,.ci span,.tag,.t,.k2,.sous,.prog .k,.gt,figcaption span,dt,h3 small,.sitem .tag,.hero-desc{
+  text-transform:none!important;letter-spacing:.01em!important}
+.h31-eye{font-size:16px!important}
+
+/* Les listes étaient des grilles « numéro | étiquette | titre » : sans numéro, on retire ces colonnes */
+.svc-liste li{grid-template-columns:minmax(0,1fr)!important}
+.dl-liste li{grid-template-columns:110px minmax(0,1fr)!important}
+.etapes li{grid-template-columns:minmax(0,1fr)!important}
+.ce-que li{grid-template-columns:minmax(0,1fr)!important}
+.prog li{grid-template-columns:minmax(0,1fr)!important}
+
+/* Numéros 01, 02… fabriqués par le style (étapes « Une demande… », exemple de programme) */
+.steps li:before,.prog li:before{content:none!important;display:none!important}
+.steps li{grid-template-columns:minmax(0,1fr)!important}
+
+/* Cartes : plus de fine ligne de couleur en haut (décision de Jay, 02/12 19h15) */
+.svc div,.cat,.cat.large,.pts li,.prog,.prog ol li,.instant,.agenda li{border-top:0!important}
+.liste a{border-top:1px solid var(--trait)!important}
+
+/* Onglets de la page Professionnels : plus de barre de couleur à gauche */
+.idx .tabs button{border-left:0!important;padding-left:0!important}
+.idx .tabs button.on{color:#fff!important;font-weight:600!important}
+</style>
 </head>
 <body>
 
@@ -95,7 +129,6 @@ footer b{color:var(--blanc);font-family:'League Spartan',sans-serif;font-weight:
 <main>
   <div>
     <div class="grand" aria-hidden="true">404</div>
-    <div class="eyebrow"><span class="n">404</span><span class="t" data-en="Page not found" data-fr="Page introuvable" data-zh="页面不存在">Page not found</span></div>
     <h1 data-en="This page stayed unseen." data-fr="Cette page est restée invisible." data-zh="这一页，未曾现身。">This page stayed unseen.</h1>
     <p class="lede" data-en="The address you followed does not lead anywhere. It may have moved, or never existed at all." data-fr="Ce lien ne mène nulle part. La page a peut-être été déplacée, ou n&#x27;a jamais existé." data-zh="您访问的链接无法打开。页面可能已经移动，或者从未存在。">The address you followed does not lead anywhere. It may have moved, or never existed at all.</p>
     <div class="row">
@@ -105,11 +138,11 @@ footer b{color:var(--blanc);font-family:'League Spartan',sans-serif;font-weight:
   </div>
   <nav class="liens" aria-label="Pages">
     <span class="t" data-en="Perhaps you were looking for" data-fr="Vous cherchiez peut-être" data-zh="您也许在找">Perhaps you were looking for</span>
-    <div class="liste"><a href="/paris.html"><span class="k"><span data-en="The base" data-fr="Notre base" data-zh="大本营">The base</span></span><b data-en="Paris" data-fr="Paris" data-zh="巴黎">Paris</b><i aria-hidden="true">&rarr;</i></a><a href="/riviera.html"><span class="k"><span data-en="Summer" data-fr="L&#x27;été" data-zh="夏季">Summer</span></span><b data-en="The Riviera" data-fr="La Riviera" data-zh="蔚蓝海岸">The Riviera</b><i aria-hidden="true">&rarr;</i></a><a href="/saison-ski-2026-2027.html"><span class="k"><span data-en="Winter" data-fr="L&#x27;hiver" data-zh="冬季">Winter</span></span><b data-en="The Alps" data-fr="Les Alpes" data-zh="阿尔卑斯">The Alps</b><i aria-hidden="true">&rarr;</i></a><a href="/ocean-indien.html"><span class="k"><span data-en="Counter-season" data-fr="Contre-saison" data-zh="反季之选">Counter-season</span></span><b data-en="Indian Ocean" data-fr="Océan Indien" data-zh="印度洋">Indian Ocean</b><i aria-hidden="true">&rarr;</i></a><a href="/formule-1.html"><span class="k"><span data-en="Grand Prix" data-fr="Grand Prix" data-zh="大奖赛">Grand Prix</span></span><b data-en="Formula 1" data-fr="Formule 1" data-zh="一级方程式赛车">Formula 1</b><i aria-hidden="true">&rarr;</i></a><a href="/professionals.html"><span class="k"><span data-en="Partners" data-fr="Partenaires" data-zh="合作伙伴">Partners</span></span><b data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</b><i aria-hidden="true">&rarr;</i></a></div>
+    <div class="liste"><a href="/paris"><span class="k"><span data-en="The base" data-fr="Notre base" data-zh="大本营">The base</span></span><b data-en="Paris" data-fr="Paris" data-zh="巴黎">Paris</b></a><a href="/riviera"><span class="k"><span data-en="Summer" data-fr="L&#x27;été" data-zh="夏季">Summer</span></span><b data-en="The Riviera" data-fr="La Riviera" data-zh="蔚蓝海岸">The Riviera</b></a><a href="/saison-ski-2026-2027"><span class="k"><span data-en="Winter" data-fr="L&#x27;hiver" data-zh="冬季">Winter</span></span><b data-en="The Alps" data-fr="Les Alpes" data-zh="阿尔卑斯">The Alps</b></a><a href="/ocean-indien"><span class="k"><span data-en="Counter-season" data-fr="Contre-saison" data-zh="反季之选">Counter-season</span></span><b data-en="Indian Ocean" data-fr="Océan Indien" data-zh="印度洋">Indian Ocean</b></a><a href="/formule-1"><span class="k"><span data-en="Grand Prix" data-fr="Grand Prix" data-zh="大奖赛">Grand Prix</span></span><b data-en="Formula 1" data-fr="Formule 1" data-zh="一级方程式赛车">Formula 1</b></a><a href="/professionals"><span class="k"><span data-en="Partners" data-fr="Partenaires" data-zh="合作伙伴">Partners</span></span><b data-en="Professionals" data-fr="Professionnels" data-zh="专业合作">Professionals</b></a></div>
   </nav>
 </main>
 
-<footer><div class="in"><span><b>UNSEEN.</b> <span data-en="Private luxury concierge, Paris." data-fr="Conciergerie privée de luxe, Paris." data-zh="巴黎私人奢华礼宾服务。">Private luxury concierge, Paris.</span></span><a href="/legal.html"><span data-en="Legal notice" data-fr="Mentions légales" data-zh="法律声明">Legal notice</span></a></div></footer>
+<footer><div class="in"><span><b>UNSEEN.</b> <span data-en="Private luxury concierge, Paris." data-fr="Conciergerie privée de luxe, Paris." data-zh="巴黎私人奢华礼宾服务。">Private luxury concierge, Paris.</span></span><a href="/legal"><span data-en="Legal notice" data-fr="Mentions légales" data-zh="法律声明">Legal notice</span></a></div></footer>
 
 <script>
 /* Même mémoire de langue que le reste du site (localStorage « unseen-lang ») */

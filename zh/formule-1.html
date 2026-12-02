@@ -333,6 +333,40 @@ section .eyebrow{display:none!important}   /* plus de petits numéros « 03 Qui 
 .confiance .bande{display:block!important}
 .confiance .marquee{width:100%!important;max-width:none!important;padding:20px 0!important}
 </style>
+
+<style id="moins-ia">
+/* Maquette 39 (02/12) : tout s'affiche tout de suite, rien n'apparaît en faisant défiler */
+.rv,.reveal,.js .rv,.js-anim .reveal,
+.js-anim .cards .card,.js-anim .dests .dest,.js-anim .srow .sitem,
+.js-anim .mosaic figure,.js-anim .timeline .tl-step,
+.js-anim .mapstage .leaflet-interactive{opacity:1!important;transform:none!important;transition:none!important}
+.js-anim .is-in .ph img,.js-anim .is-in .sph img,.js-anim .is-in figure img,
+.js-anim .is-in .rule-accent,.js-anim .is-in .wl{animation:none!important}
+
+/* Surtitres gardés, mais écrits normalement (plus de majuscules espacées) */
+.h31-eye,.g34>span,.fiche .t,.ci .lbl,.ci span,.tag,.t,.k2,.sous,.prog .k,.gt,figcaption span,dt,h3 small,.sitem .tag,.hero-desc{
+  text-transform:none!important;letter-spacing:.01em!important}
+.h31-eye{font-size:16px!important}
+
+/* Les listes étaient des grilles « numéro | étiquette | titre » : sans numéro, on retire ces colonnes */
+.svc-liste li{grid-template-columns:minmax(0,1fr)!important}
+.dl-liste li{grid-template-columns:110px minmax(0,1fr)!important}
+.etapes li{grid-template-columns:minmax(0,1fr)!important}
+.ce-que li{grid-template-columns:minmax(0,1fr)!important}
+.prog li{grid-template-columns:minmax(0,1fr)!important}
+
+/* Numéros 01, 02… fabriqués par le style (étapes « Une demande… », exemple de programme) */
+.steps li:before,.prog li:before{content:none!important;display:none!important}
+.steps li{grid-template-columns:minmax(0,1fr)!important}
+
+/* Cartes : plus de fine ligne de couleur en haut (décision de Jay, 02/12 19h15) */
+.svc div,.cat,.cat.large,.pts li,.prog,.prog ol li,.instant,.agenda li{border-top:0!important}
+.liste a{border-top:1px solid var(--trait)!important}
+
+/* Onglets de la page Professionnels : plus de barre de couleur à gauche */
+.idx .tabs button{border-left:0!important;padding-left:0!important}
+.idx .tabs button.on{color:#fff!important;font-weight:600!important}
+</style>
 </head>
 <body>
 
@@ -357,7 +391,6 @@ section .eyebrow{display:none!important}   /* plus de petits numéros « 03 Qui 
   </div>
   <div class="veil"></div>
   <div class="hero-in">
-    <div class="hero-desc" data-en="Formula 1" data-fr="Formule 1" data-zh="一级方程式赛车">一级方程式赛车</div>
     <div class="hero-body">
       <h1 data-en="The race, watched from where it matters." data-fr="La course, vue depuis les meilleures places." data-zh="赛事近在眼前，尽享最佳视角。">赛事近在眼前，尽享最佳视角。</h1>
       <p data-en="Monaco in June. The paddock on race morning. A table that's still open on Saturday night, in a town where every table is booked by February. We hold the weekend months before the grid is set." data-fr="Monaco en juin. Le paddock le matin de la course. Une table encore disponible le samedi soir, dans une ville où tout est réservé dès février. Nous bloquons votre week-end des mois avant que la grille de départ ne soit connue." data-zh="六月的摩纳哥。比赛日清晨的维修区。二月便已订满的小镇里，周六夜晚仍为您留出的一席餐桌。早在赛程排定之前，我们已为您锁定整个周末。">六月的摩纳哥。比赛日清晨的维修区。二月便已订满的小镇里，周六夜晚仍为您留出的一席餐桌。早在赛程排定之前，我们已为您锁定整个周末。</p>
@@ -372,7 +405,6 @@ section .eyebrow{display:none!important}   /* plus de petits numéros « 03 Qui 
 <section id="why" class="sec-white">
   <div class="wrap">
     <div class="head">
-      <div class="eyebrow"><span class="n">01</span><span class="t" data-en="Why now" data-fr="Pourquoi maintenant" data-zh="为什么现在预订">为什么现在预订</span></div>
       <h2 data-en="Booked before the season is announced." data-fr="Tout se réserve avant même l&#x27;annonce du calendrier." data-zh="赛历公布之前，便已为您预订。">赛历公布之前，便已为您预订。</h2>
       <p class="lede" data-en="Hospitality packages and paddock access sell out months ahead, often before the calendar itself is confirmed. We hold what matters for the weekend you want, starting with Monaco." data-fr="Les packages hospitalité et les accès paddock s&#x27;arrachent des mois à l&#x27;avance, parfois avant même la confirmation du calendrier. Nous réservons l&#x27;essentiel pour le week-end de votre choix, à commencer par Monaco." data-zh="贵宾席与维修区通行权常常提前数月售罄，有时甚至早于赛历本身的公布。从摩纳哥开始，我们为您锁定真正重要的那个周末。">贵宾席与维修区通行权常常提前数月售罄，有时甚至早于赛历本身的公布。从摩纳哥开始，我们为您锁定真正重要的那个周末。</p>
     </div>
@@ -382,7 +414,6 @@ section .eyebrow{display:none!important}   /* plus de petits numéros « 03 Qui 
 <section id="races" class="sec-pale">
   <div class="wrap">
     <div class="head">
-      <div class="eyebrow"><span class="n">02</span><span class="t" data-en="The weekends" data-fr="Les week-ends" data-zh="精彩赛事周末">精彩赛事周末</span></div>
       <h2 data-en="Three races, one standard." data-fr="Trois courses, une seule exigence." data-zh="三场赛事，同一份品质。">三场赛事，同一份品质。</h2>
     </div>
     <div class="srow">
@@ -414,14 +445,13 @@ section .eyebrow{display:none!important}   /* plus de petits numéros « 03 Qui 
 <section id="what" class="sec-dark">
   <div class="wrap">
     <div class="head">
-      <div class="eyebrow"><span class="n">03</span><span class="t" data-en="What we arrange" data-fr="Ce qu'on organise" data-zh="我们为您安排">我们为您安排</span></div>
       <h2 data-en="One contact. Everything the weekend needs." data-fr="Un seul interlocuteur pour tout votre week-end." data-zh="一位联系人，满足这个周末的所有需求。">一位联系人，满足这个周末的所有需求。</h2>
     </div>
     <div class="list-sec">
-      <div class="list-row"><span class="k">01</span><p data-en="Hospitality or paddock access, held before the good tiers are gone." data-fr="Un accès hospitalité ou paddock, réservé avant que les meilleures places ne partent." data-zh="贵宾席或维修区通行权，在优质席位售罄前为您锁定。">贵宾席或维修区通行权，在优质席位售罄前为您锁定。</p></div>
-      <div class="list-row"><span class="k">02</span><p data-en="Private transport to the circuit, door to grid." data-fr="Un transport privé jusqu&#x27;au circuit, de votre porte à la grille de départ." data-zh="私人专车直达赛道，从酒店门口一路送到发车区。">私人专车直达赛道，从酒店门口一路送到发车区。</p></div>
-      <div class="list-row"><span class="k">03</span><p data-en="A terrace, a yacht, or a table for the nights around the race." data-fr="Une terrasse, un yacht, ou une table pour les soirées du week-end." data-zh="比赛期间的露台、游艇或餐桌预订。">比赛期间的露台、游艇或餐桌预订。</p></div>
-      <div class="list-row"><span class="k">04</span><p data-en="Whatever the weekend needs, through one contact." data-fr="Tout le reste, avec un seul interlocuteur." data-zh="这一周末真正需要的一切，由一位联系人为您处理。">这一周末真正需要的一切，由一位联系人为您处理。</p></div>
+      <div class="list-row"><p data-en="Hospitality or paddock access, held before the good tiers are gone." data-fr="Un accès hospitalité ou paddock, réservé avant que les meilleures places ne partent." data-zh="贵宾席或维修区通行权，在优质席位售罄前为您锁定。">贵宾席或维修区通行权，在优质席位售罄前为您锁定。</p></div>
+      <div class="list-row"><p data-en="Private transport to the circuit, door to grid." data-fr="Un transport privé jusqu&#x27;au circuit, de votre porte à la grille de départ." data-zh="私人专车直达赛道，从酒店门口一路送到发车区。">私人专车直达赛道，从酒店门口一路送到发车区。</p></div>
+      <div class="list-row"><p data-en="A terrace, a yacht, or a table for the nights around the race." data-fr="Une terrasse, un yacht, ou une table pour les soirées du week-end." data-zh="比赛期间的露台、游艇或餐桌预订。">比赛期间的露台、游艇或餐桌预订。</p></div>
+      <div class="list-row"><p data-en="Whatever the weekend needs, through one contact." data-fr="Tout le reste, avec un seul interlocuteur." data-zh="这一周末真正需要的一切，由一位联系人为您处理。">这一周末真正需要的一切，由一位联系人为您处理。</p></div>
     </div>
   </div>
 </section>
@@ -437,7 +467,6 @@ section .eyebrow{display:none!important}   /* plus de petits numéros « 03 Qui 
 <section class="sec-pale cta-band">
   <div class="wrap">
     <div class="head">
-      <div class="eyebrow" style="justify-content:center"><span class="n">04</span><span class="t" data-en="Your weekend" data-fr="Votre week-end" data-zh="您的赛事周末">您的赛事周末</span></div>
       <h2 data-en="Tell us which race." data-fr="Dites-nous quelle course vous intéresse." data-zh="告诉我们您的选择。">告诉我们您的选择。</h2>
       <p class="lede" data-en="One message is enough to start. We come back to you within 24 hours." data-fr="Un message suffit pour commencer. Nous revenons vers vous sous 24 heures." data-zh="一条消息，即可开始。我们将在24小时内与您联系。">一条消息，即可开始。我们将在24小时内与您联系。</p>
     </div>
