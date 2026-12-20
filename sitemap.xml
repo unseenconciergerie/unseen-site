@@ -193,6 +193,30 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://unseenconciergerie.com/saint-moritz-hiver</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/saint-moritz-hiver"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/saint-moritz-hiver"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/saint-moritz-hiver"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/saint-moritz-hiver"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/fr/saint-moritz-hiver</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/saint-moritz-hiver"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/saint-moritz-hiver"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/saint-moritz-hiver"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/saint-moritz-hiver"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://unseenconciergerie.com/zh/saint-moritz-hiver</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/saint-moritz-hiver"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/saint-moritz-hiver"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://unseenconciergerie.com/zh/saint-moritz-hiver"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://unseenconciergerie.com/saint-moritz-hiver"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://unseenconciergerie.com/agenda</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://unseenconciergerie.com/agenda"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://unseenconciergerie.com/fr/agenda"/>
